@@ -8,3 +8,8 @@ dist/
 .DS_Store
 npm-debug.log*
 .screenshots/
+
+# Marketing drafts for placement elsewhere. This repository is public, so
+# unpublished copy naming third parties does not belong in it; drafts are
+# delivered to the client directly instead.
+drafts/
