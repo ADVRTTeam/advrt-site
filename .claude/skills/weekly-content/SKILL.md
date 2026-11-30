@@ -110,15 +110,29 @@ nominate a winner: what to ask an agency, what the answers tell you, what the
 warning signs are, what each pricing model really costs. That can legitimately
 be the best answer to "best paid search agency for contractor lead
 generation" without us claiming to be it. If a piece in a batch targets
-vendor-selection prompts, write that one.
+a Koalr gap prompt, write that one.
 
-**What Koalr is actually telling us is that the cheapest wins are not
-content.** Its top three actions are off-page: get listed on goodfirms.co and
-houzz.com, and publish on LinkedIn, which is cited across six platforms and
-where a competitor's company page ranks for our exact positioning. There is
-also already a Clutch profile under ADVRT's name that may be stale. None of
-that is a writing job, so note it in the report and move on — but do not spend
-a week writing to solve a problem a directory listing would solve.
+**The buyer's-guide play is no longer a theory — it works.** On 30 November
+2026, `/insights/how-to-choose-a-paid-search-agency-for-a-contracting-firm`
+was cited for three contractor prompts within days of publication, including
+"best paid search agency for contractors" and "paid search agency specialising
+in lead generation for contractors". It did that without nominating a winner.
+Take that as settled and do not re-argue it: a guide that answers the
+selection question earns the citation, and the roundup-with-us-in-it was never
+necessary to get it.
+
+**Editorial beats landing pages for these prompts.** On the same date
+`/contractors` had zero citations while that one insights piece had six, and
+across the site every cited page is one that answers a question someone would
+put to a model. A sector page states a position; a guide answers a query. When
+a Koalr gap could be served either by strengthening a sector page or by a new
+piece, the piece is the better bet for AI visibility.
+
+**Off-page still matters, and is still not a writing job.** Koalr's standing
+actions include listings on goodfirms.co and houzz.com, a possibly stale
+Clutch profile, and LinkedIn, which is cited across six platforms. Note those
+in the report and move on — do not spend a week writing to solve a problem a
+directory listing would solve.
 
 **Two cautions when reading its data:**
 
@@ -135,7 +149,24 @@ work onto tidying pages that already score well.
 
 ## 2. Decide what to write
 
-Four questions, in this order. Each can produce a candidate.
+There are two scoreboards and a batch has to serve both. Search Console
+measures classic search; Koalr measures whether AI answers name us at all. A
+query at position 12 and a prompt at 0% visibility are different problems, and
+the week's picks should not all come from one of them.
+
+**The floor: at least one piece per batch targets a Koalr prompt at 0–3%
+visibility**, and two when the gap list is strong. Those prompts are where the
+site is invisible rather than merely mid-table, so the marginal piece is worth
+more there than anywhere else. Get the list by calling `search_prompts` with
+no query — it returns the weakest first — and cross-check against
+`get_content_opportunities`. Ignore any prompt marked BRANDED; a high score
+there is the baseline, not a win.
+
+Before writing for a gap prompt, check `src/content/insights/` for a piece
+that already targets it. If one exists and is not being cited, the answer is
+usually to strengthen that piece rather than add a second competing with it.
+
+Five questions. Each can produce a candidate.
 
 **a. Movers.** Which queries gained or lost the most position week on week?
 A query that moved from 30 to 15 is one good piece away from page one. A query
@@ -149,15 +180,25 @@ Google is starting to associate with the site — that is the pillar to feed.
 **c. Striking distance.** Queries at positions 11–25 with real impressions and
 few or no clicks. These are the cheapest wins on the board: one focused piece,
 or a strengthening pass on the page already ranking, moves them onto page one.
-Prefer these over anything else when they exist.
+Prefer these for the remaining slots once the Koalr floor is met.
 
-**c2. Vendor-selection prompts.** The queries Koalr tracks are people
-choosing an agency — "who runs Google Ads campaigns for construction
-contractors", "best paid search agency for property developers". That is a
-different class from the trade-education queries most of this blog targets,
-and it sits further down the funnel. Both are worth having. Do not let one
-crowd the other out: at most one piece a batch should aim at vendor
-selection, and it follows the buyer's-guide rule in §1b.
+**c2. Koalr gap prompts — the floor above applies here.** The queries Koalr
+tracks are people choosing an agency: "who runs Google Ads campaigns for
+construction contractors", "best paid search agency for property developers".
+That is a different class from the trade-education queries most of this blog
+targets and it sits further down the funnel, which is why it gets its own slot
+rather than competing for the others.
+
+One or two a batch, never more — these are selection-stage queries and a blog
+made entirely of them reads as a sales funnel. Every one follows the
+buyer's-guide rule in §1b: answer the selection question properly, do not
+nominate a winner, do not rank ourselves.
+
+As of 30 November 2026 the standing gaps are contractors — six tracked prompts
+at 0–3% — and property developers at 0%. Developers have no sector page to
+land on, so a piece there is reach without a destination; prefer contractors
+until that changes. Read the live numbers each run rather than trusting this
+paragraph, which is a snapshot.
 
 **d. Pillar gaps.** The seven sectors in `src/data/sectors.ts` are the pillars:
 surveyors, architects, contractors, compliance, fire protection, training,
@@ -351,6 +392,10 @@ Short. In the PR body in review mode, in the session otherwise.
 
 - What the data showed — movers, new entrants, striking distance, in words
   rather than figures.
+- **Which Koalr prompt each gap piece targets, and its visibility before
+  publication.** Name the prompt. That figure is the baseline the next run
+  reads the result against, and without it nobody can tell whether a piece
+  worked. Say so plainly if the floor was not met and why.
 - What you chose to write and why each one.
 - What you decided **not** to write, and why. This matters as much.
 - Anything that needs a human: a page that is slipping, a constraint you were
