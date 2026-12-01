@@ -228,6 +228,19 @@ export const sectors: Sector[] = [
     "faqHead": "What surveyors ask first.",
     "faqs": [
       {
+        "q": "Are the enquiries exclusive, or shared with other surveyors?",
+        "a": "Exclusive. Every enquiry generated through your build goes to your firm alone and is never sold on or shared with competing practices. That is the main difference from comparison platforms, which sell the same enquiry to several surveyors and leave each one competing on who calls back first and who quotes lowest. The landing pages, the Google Ads account and the data all sit in your name, so the enquiries are yours in every sense."
+      },
+      {
+        "q": "How does lead generation work for a surveying business in the UK?",
+        "a": "It starts with a landing page for each instruction type you want more of — Level 2 and Level 3 surveys, valuations, specific defect reports — rather than one generic page. Paid search campaigns are built around those instruction types and your working area, a short qualification step filters out mismatched enquiries before they reach you, and conversion tracking follows each enquiry from the click to the instruction, so you can see what an instruction actually costs. The system is built in around four weeks and handed over, so it keeps working whether or not an agency stays involved."
+      },
+      {
+        "q": "What should a building surveyor look for in a paid search agency?",
+        "a": "Four things, in order. Whether they have run paid search for surveyors before, because the difference between a Level 2 and a Level 3 enquiry is not something an agency should learn on your budget. Whether the enquiries are exclusive to you or resold. Whether you will own the Google Ads account, the landing pages and the data at the end, or be renting them. And whether they can show you the cost of an instruction rather than the cost of a click. An agency that answers all four clearly is worth a conversation; one that is vague on ownership is not."
+      },
+
+      {
         "q": "I already rank organically. Why pay for ads?",
         "a": "Keep it. Paid search is incremental to organic, not a replacement. It covers the instruction types and areas you don't rank for, and the relevance signals it builds help organic and AI search too."
       },
