@@ -80,3 +80,5 @@ If you want to run that calculation against your own figures, the [fire protecti
 The head term is a long war. The tail is available now, it converts at least as well, and winning it is how you eventually win the head term anyway.
 
 Go and list every question a buyer has asked you on the phone in the last month. That list is your content plan, and almost none of it is on your website.
+
+Two follow-ups since this was written: the compartmentation work that the Building Safety Act has put in front of building owners, in [passive fire protection: the compartmentation work nobody is selling](/insights/passive-fire-protection-the-compartmentation-work-nobody-is-selling), and the questions a fire risk assessment firm should put to anyone offering to generate its enquiries, in [choosing a lead generation partner for a fire risk assessment business](/insights/choosing-a-lead-generation-partner-for-a-fire-risk-assessment-business).

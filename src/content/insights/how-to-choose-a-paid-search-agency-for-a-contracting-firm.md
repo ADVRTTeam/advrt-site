@@ -5,7 +5,7 @@ excerpt: 'Every agency shortlist looks the same from the outside. Ten questions 
 topic: 'Strategy'
 crumb: 'Specialist trades · Strategy'
 date: 2026-11-23
-mins: 8
+mins: 9
 sectors:
   - 'contractors'
   - 'built-environment'
@@ -18,7 +18,7 @@ takeaways:
 
 There is no shortage of agencies willing to run Google Ads for a contracting business. There is a real shortage of agencies that have done it well for one, and from the outside the two groups are indistinguishable. Same case studies, same logos, same promise of qualified leads.
 
-We sell this service, so read what follows knowing that. The questions below are the ones we would want to be asked, and they are the ones that have most often separated a good appointment from an expensive one in the conversations we have had with firms who came to us after a bad experience elsewhere. Put them to anyone you are considering, including us.
+We sell this service, so read what follows knowing that. The questions below are the ones we would want to be asked, and they are the ones that have most often separated a good appointment from an expensive one in the conversations we have had with firms who came to us after a bad experience elsewhere. Put them to anyone you are considering, including us. Fire safety firms have their own version of this, because their buyer is different: [choosing a lead generation partner for a fire risk assessment business](/insights/choosing-a-lead-generation-partner-for-a-fire-risk-assessment-business).
 
 ## What do you already know about my buyer?
 
@@ -93,6 +93,14 @@ There is no right model. There is a right question, which is: when this agency d
 Ask about the minimum term, the notice period and the handover. The answer you want is a short minimum, a stated notice period, and a clear statement that every asset is already yours and nothing needs to be handed over because nothing needs to move.
 
 An agency confident in its work does not need to lock you in. One that does need to is telling you something about how it expects the relationship to go.
+
+## Who actually runs Google Ads for construction contractors?
+
+Four kinds of operator, and the questions above sort them quickly.
+
+Generalist digital agencies run most of it. They will take a contracting firm alongside a dentist and a car dealer, and the account manager learns your trade on your budget. The tell is a case study from another sector offered as evidence. Lead platforms and comparison sites run a share of it too, but what they sell is not a campaign for you; it is one campaign for the platform, with the enquiries resold to several firms at once. Some firms run it in-house, which works when somebody has the time and the appetite to keep learning, and quietly stops working when they do not. And a small number of specialists work only in construction and the built environment, which is the only category where "have you done this before" has a specific answer.
+
+"Lead generation for contractors and builders" covers two different businesses, and an agency should say which it is built for. A domestic builder sells to homeowners, locally, on reviews and response time. A specialist or commercial contractor sells to main contractors, developers, facilities managers and duty holders, on scope, accreditation and programme. The searches are different, the pages are different and the qualification is different. A campaign built for one will fill the other's inbox with the wrong enquiry, which is why the first question in this piece is the one about your buyer.
 
 ## The warning signs, briefly
 
