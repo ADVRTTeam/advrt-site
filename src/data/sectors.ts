@@ -13,6 +13,8 @@ export interface Sector {
   short: string;
   crumb: string;
   metaTitle: string;
+  /** Short subject used as internal link anchor text. */
+  anchor: string;
   metaDescription: string;
   h1a: string;
   h1b: string;
@@ -89,7 +91,8 @@ export const sectors: Sector[] = [
     "slug": "surveyors",
     "short": "Surveyors",
     "crumb": "01 Surveyors",
-    "metaTitle": "Marketing for surveyors | ADVRT",
+    "metaTitle": "Lead generation & paid search agency for surveyors | ADVRT",
+    "anchor": "Lead generation for surveyors",
     "metaDescription": "Exclusive survey and valuation enquiries for RICS firms, never shared with four rivals. Paid search built on live surveyor data. A plan, not a pitch.",
     "h1a": "Instructions you want.",
     "h1b": "Not leads you share.",
@@ -274,7 +277,8 @@ export const sectors: Sector[] = [
     "slug": "architects",
     "short": "Architects",
     "crumb": "02 Architects",
-    "metaTitle": "Marketing for architects | ADVRT",
+    "metaTitle": "Lead generation & paid search agency for architects | ADVRT",
+    "anchor": "Lead generation for architects",
     "metaDescription": "Paid search and social that brings architecture practices the right commissions, qualified on budget, scope and planning status before they reach you.",
     "h1a": "The right projects.",
     "h1b": "Not just more enquiries.",
@@ -478,7 +482,8 @@ export const sectors: Sector[] = [
     "slug": "contractors",
     "short": "Contractors",
     "crumb": "04 Contractors",
-    "metaTitle": "Marketing for specialist contractors | ADVRT",
+    "metaTitle": "Lead generation agency for specialist contractors UK | ADVRT",
+    "anchor": "Lead generation for specialist contractors",
     "metaDescription": "Exclusive, high-value enquiries for specialist contractors: damp proofing, asbestos, air conditioning and fire protection. Qualified on scope and budget.",
     "h1a": "Work you choose.",
     "h1b": "Not jobs you chase.",
@@ -705,7 +710,8 @@ export const sectors: Sector[] = [
     "slug": "compliance",
     "short": "Compliance",
     "crumb": "05 Compliance",
-    "metaTitle": "Marketing for compliance firms | ADVRT",
+    "metaTitle": "Lead generation for compliance firms | ADVRT",
+    "anchor": "Lead generation for compliance firms",
     "metaDescription": "Fill the diary with EPC, EICR, gas safety and fire risk assessment bookings. Local paid search built for buyers who need the certificate this week.",
     "h1a": "Inspections booked.",
     "h1b": "Not quotes chased.",
@@ -945,7 +951,8 @@ export const sectors: Sector[] = [
     "slug": "fire-protection",
     "short": "Fire protection",
     "crumb": "Fire protection",
-    "metaTitle": "Marketing for fire protection companies | ADVRT",
+    "metaTitle": "Lead generation for fire protection companies UK | ADVRT",
+    "anchor": "Lead generation for fire protection companies",
     "metaDescription": "Lead generation for fire protection firms: risk assessments, extinguishers, alarms, emergency lighting and passive fire protection. Exclusive, qualified enquiries.",
     "h1a": "Contracts, not callouts.",
     "h1b": "Compliance that recurs.",
@@ -1185,7 +1192,8 @@ export const sectors: Sector[] = [
     "slug": "training",
     "short": "Training",
     "crumb": "06 Training",
-    "metaTitle": "Marketing for training providers | ADVRT",
+    "metaTitle": "Lead generation for training providers | ADVRT",
+    "anchor": "Lead generation for training providers",
     "metaDescription": "Fill every course date. Paid search and social for built-environment training providers, with separate journeys for employers and individual learners.",
     "h1a": "Full courses.",
     "h1b": "Not empty seats.",
@@ -1425,7 +1433,8 @@ export const sectors: Sector[] = [
     "slug": "built-environment",
     "short": "Built environment",
     "crumb": "07 Wider built environment",
-    "metaTitle": "Marketing for the built environment | ADVRT",
+    "metaTitle": "Qualified lead generation for built environment firms | ADVRT",
+    "anchor": "Lead generation for the built environment",
     "metaDescription": "Lead generation for engineers, planners, consultancies and specialist trades. Campaigns built around your best-margin services, not generic templates.",
     "h1a": "Specialist work.",
     "h1b": "Specialist marketing.",
@@ -1628,12 +1637,13 @@ export const sectors: Sector[] = [
 ];
 
 /**
- * The phrase a sector should be linked with — the subject of its own title
- * tag, e.g. "Marketing for specialist contractors". Internal links use it as
- * anchor text so what points at the page agrees with what the page claims.
+ * The phrase a sector should be linked with. Internal links use it as
+ * anchor text so what points at the page agrees with what the page is
+ * titled: the title carries the buyer's full phrasing ("paid search agency",
+ * "UK"), the anchor is its short subject.
  */
 export function anchorFor(sector: Sector): string {
-  return sector.metaTitle.replace(/\s*\|\s*ADVRT\s*$/, '').trim();
+  return sector.anchor;
 }
 
 export const bySlug = new Map(sectors.map((s) => [s.slug, s]));
