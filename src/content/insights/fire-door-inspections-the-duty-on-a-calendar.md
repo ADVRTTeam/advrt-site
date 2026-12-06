@@ -79,3 +79,5 @@ One last point, because it decides how many pages this takes. A managing agent w
 A regulation wrote the demand onto a calendar. The buyers are working out their obligations in public, by typing them into a search box. The firms who could answer them are, by and large, describing their services instead.
 
 If you run a passive fire business or a [fire protection firm](/fire-protection) that does doors as part of the mix, this is the discipline where the gap between what is asked and what is answered is widest, and it is the one where a handful of honest pages would put you in front of the right buyer first. The same shape holds across the [compliance disciplines](/compliance) we work in. Fire doors are simply the clearest case of it.
+
+What the quarterly check finds behind the door is the subject of its own piece: [passive fire protection: the compartmentation work nobody is selling](/insights/passive-fire-protection-the-compartmentation-work-nobody-is-selling).
