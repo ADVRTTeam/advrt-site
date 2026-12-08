@@ -69,3 +69,5 @@ The discipline that keeps a form honest: for each field, ask what you would do d
 Most forms in this industry can lose a third of their fields and gain a better enquiry, simply by replacing the questions that flatter the business with the ones that price the job.
 
 And a last practical note: make it work on a phone. Most first contact in the built environment now happens on mobile, often standing in the property being discussed. A form that needs pinching and zooming is a form that gets abandoned, however good the questions are.
+
+For architecture practices, where the form has to ask for a site, a budget, a stage and a decision-maker without putting off a nervous first-time client, [lead generation for architects](/insights/lead-generation-for-architects) works through the specifics.

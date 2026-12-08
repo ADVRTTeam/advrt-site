@@ -67,3 +67,5 @@ Every compliance firm says the same thing: the market is brutal on price. It is 
 Being cheapest is one way to win. Being easiest is another, and it is more defensible. Clear pricing, honest availability, an instant quote where the work is fixed-price, and a call back in minutes rather than hours. Plenty of buyers will pay a little more for certainty when they are against a deadline.
 
 What loses the job is ambiguity: no price, no availability, a contact form that promises a response within two working days. By then they have booked someone else.
+
+Fire is the discipline where all of this applies hardest, because the buyer can name the regulation and the work recurs. [Google Ads for fire protection companies](/insights/google-ads-for-fire-protection-companies) takes the same argument through the five lines of work a fire company sells.
