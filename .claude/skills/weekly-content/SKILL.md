@@ -274,7 +274,13 @@ One per article, through AIBox. The box is already built and reusable:
   another.
 - Call `aibox_run_box` with `rows`, one row per article:
   `{"concept": "<a concrete abstract subject>"}`. Poll `aibox_get_run` until
-  `status: "completed"`. Roughly 8 credits a row, 90 seconds for a batch.
+  `status: "completed"`. About 90 seconds for a batch.
+- **Budget about 70 credits a row, not the 8 the run estimate shows.** The
+  estimate only counts the prompt-writing step; the image render itself is
+  roughly 62 credits on top, and every batch since November has landed at
+  70.57 a row. The spend gate uses the estimate, so it will never stop a
+  batch — three covers cost about 210 credits, and that is normal, not an
+  overrun.
 - If `aibox_prepare_rows` refuses the box as unpublished, pass
   `source: "draft"`. `aibox_run_box` does not need it.
 
