@@ -283,6 +283,12 @@ One per article, through AIBox. The box is already built and reusable:
   overrun.
 - If `aibox_prepare_rows` refuses the box as unpublished, pass
   `source: "draft"`. `aibox_run_box` does not need it.
+- **Cheapest model that is still good enough, always.** This is a standing
+  instruction for every AIBox image request, not just covers. The cover box
+  already renders on the cheapest tier. For any other image on this account,
+  use Gemini flash-lite (about 62 credits) unless there is a specific reason
+  it cannot do the job, and never reach for Gemini 3 Pro (about 250) or
+  Recraft vector (about 560) without saying why first.
 
 Concepts that work: a matte grey geometric object with exactly one element in
 orange. "A manifold of grey matte pipes meeting at right angles, with one
