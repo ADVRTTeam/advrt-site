@@ -49,7 +49,7 @@ Put them together and you get cost per instruction. As an illustration: say a ch
 
 An enquiry from your own landing page behaves differently. The homeowner searched for the thing you do, read a page about exactly that service, and chose to contact you by name. There's no race because there's no queue. Nobody else got the lead.
 
-That intent shows up everywhere downstream: they answer the phone, they've usually got the property details ready, and they're comparing you against doing nothing rather than against four rivals. Exclusive enquiries tend to cost more per lead and convert at a rate that makes the comparison-site maths look silly.
+That intent shows up everywhere downstream: they answer the phone, they've usually got the property details ready, and they're comparing you against doing nothing rather than against four rivals. Exclusive enquiries tend to cost more per lead and convert at a rate that makes the comparison-site maths look silly. The sharpest version of this in commercial work is the tenant who has just been served a schedule and has weeks to respond: [dilapidations and the 56-day clock](/insights/dilapidations-the-56-day-clock) is about winning that instruction.
 
 ## How to find your number
 
