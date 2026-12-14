@@ -39,7 +39,7 @@ More demand, less competition, worse positions. That is the whole argument in on
 
 It is obvious once you think about how compliance work is actually bought.
 
-Nobody wakes up wanting an asbestos survey. Something happens — a letter, a renewal, a sale, a tenant, a notice — and the first reaction is not "who can do this" but "what is this and do I have to". Only once they have established that they are obliged, and roughly what it costs, do they start looking for someone to do it.
+Nobody wakes up wanting an asbestos survey. Something happens — a letter, a renewal, a sale, a tenant, a notice — and the first reaction is not "who can do this" but "what is this and do I have to". Only once they have established that they are obliged, and roughly what it costs, do they start looking for someone to do it. Sometimes the law writes the question for them: a commercial tenant served with a schedule has a published deadline to answer it, which is why [dilapidations and the 56-day clock](/insights/dilapidations-the-56-day-clock) is such a clean example of the pattern.
 
 By the time they reach the supplier-selection search, most of the decision has already been made: whether to act, when, and roughly what budget. If you only appear at that final stage, you are competing on price against everyone else who appears at that final stage, for a buyer whose expectations were set by somebody else's page.
 

@@ -34,7 +34,7 @@ Four buyers, and the account has to know which of them it is for.
 
 **Homeowners** buying domestic work. The biggest volume by far, the lowest value, and the buyer every generic account is accidentally built for.
 
-"Lead generation for contractors and builders" is sold as one product and it is two. A domestic builder sells locally, on reviews and response time, to one person who is spending their own money. A specialist or commercial contractor sells regionally, on scope and accreditation, to someone spending a client's money against a programme. If the account mixes them, the homeowner volume swamps the commercial signal, the budget drains on the wrong clicks, and the estimator stops answering the phone. Pick the buyer first. Everything below assumes you picked the commercial one.
+"[Lead generation for contractors and builders](/insights/lead-generation-for-contractors-and-builders-uk)" is sold as one product and it is two. A domestic builder sells locally, on reviews and response time, to one person who is spending their own money. A specialist or commercial contractor sells regionally, on scope and accreditation, to someone spending a client's money against a programme. If the account mixes them, the homeowner volume swamps the commercial signal, the budget drains on the wrong clicks, and the estimator stops answering the phone. Pick the buyer first. Everything below assumes you picked the commercial one.
 
 ## What does a campaign for a specialist contractor look like?
 
