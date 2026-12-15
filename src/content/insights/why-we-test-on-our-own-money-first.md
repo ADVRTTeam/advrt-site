@@ -16,7 +16,7 @@ takeaways:
   - 'The practical benefit is that your campaigns start from structures already converting, so you skip the learning phase.'
 ---
 
-Here is how agency onboarding usually works, stated plainly because it is rarely admitted.
+Agency onboarding usually goes like this, though few agencies will say so.
 
 A firm signs up. The agency has not worked in their sector before, or has worked in it shallowly. So the first two or three months are spent finding out which keywords convert, which ad copy lands, which questions a form needs to ask. Some of it works, much of it does not, and the whole education is paid for out of the client's ad budget.
 
@@ -66,7 +66,7 @@ The practical consequence is a shorter road.
 
 When we build for a surveying firm, the campaign structure, keyword themes, match types and form questions all start from what is converting on our own surveyor campaigns right now. Day one is not a guessing game. It is an adaptation of something already working, tuned to your patch, your service list and the instructions you actually want.
 
-The same applies across the sectors we run brands in: property, compliance, green home improvement and retrofit, trade-led home improvement. Different verticals, same principle.
+The same applies across the sectors we run brands in: property, compliance, green home improvement and retrofit, trade-led home improvement.
 
 To be clear about the limits, because overclaiming here would be exactly the behaviour we are describing: this does not make a new account instantly optimal. Every firm has its own fees, geography, capacity and competitive situation, and those take real data to tune. What it does is remove the expensive, generic part of the learning curve, so your budget is spent on refinement rather than on discovering fundamentals we already know.
 

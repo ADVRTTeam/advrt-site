@@ -18,7 +18,7 @@ takeaways:
 
 A fire protection company is usually five businesses sharing one van. Risk assessments, extinguishers, alarms and detection, emergency lighting, and passive protection, with doors and sprinklers for some. Each has a different buyer, a different trigger, a different standard and a different margin. The Google Ads account almost always treats them as one.
 
-That is the mistake this piece is about. The fix is structural rather than clever, and most of it is deciding which of the five you are actually trying to grow.
+The fix is structural rather than clever, and most of it is deciding which of the five you are actually trying to grow.
 
 [Google Ads for compliance firms](/insights/google-ads-for-compliance-firms) makes the general case that a compliance buyer is on a deadline and the search is already the decision. Fire is the sector where that is most true and most ignored, because the deadline comes from a regulation the buyer can name.
 
@@ -26,7 +26,7 @@ That is the mistake this piece is about. The fix is structural rather than cleve
 
 Put every discipline in one campaign and the platform optimises towards whichever converts most cheaply. That is extinguishers: high volume, low value, bought by office managers in a hurry. The campaign fills with extinguisher clicks, the budget goes, and the passive protection work that would have paid for the year never gets bought because its clicks cost more and its searches are rarer.
 
-Split by discipline and each line of work gets its own budget, its own bids and its own negatives. You can push assessments in the autumn when insurers renew, throttle extinguishers when the diary is full, and run passive protection at a bid the contract value justifies. One campaign per discipline is not tidiness. It is the only way to buy the work you want rather than the work that is cheapest.
+Split by discipline and each line of work gets its own budget, its own bids and its own negatives. You can push assessments in the autumn when insurers renew, throttle extinguishers when the diary is full, and run passive protection at a bid the contract value justifies. One campaign per discipline is the only way to buy the work you want rather than the work that is cheapest.
 
 ## Which disciplines pay for their own clicks?
 

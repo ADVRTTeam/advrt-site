@@ -182,9 +182,8 @@ const tick = `<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke
         </div>
         <h2 class="q" style="margin-top:30px">Book your <em>discovery call.</em></h2>
         <p class="lede" style="margin-top:14px;max-width:580px">
-          Your brief is in. The discovery call is how your enquiry gets looked at fastest:
-          30 minutes to talk it through, so we come back with a plan, not a pitch.
-          Pick a time that suits.
+          Your brief is in. The quickest way to get it looked at is a 30-minute call to
+          talk it through, so we come back with a plan, not a pitch. Pick a time that suits.
         </p>
         <div class="recap" id="recap" style="margin-top:22px" aria-label="Your brief at a glance"></div>
 
@@ -488,7 +487,7 @@ const tick = `<svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke
       tag.async = true;
       tag.addEventListener('error', () => {
         callError.textContent =
-          `The calendar didn't load. Your brief is already with us — call ${cal.dataset.phone} if you'd like to talk sooner.`;
+          `The calendar didn't load. Your brief is already with us. Call ${cal.dataset.phone} if you'd like to talk sooner.`;
         callError.hidden = false;
       });
       document.body.appendChild(tag);

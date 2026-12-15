@@ -16,7 +16,7 @@ takeaways:
   - 'You do not need to replace your website. Focused pages can sit alongside the site you already have.'
 ---
 
-Here is the most common paid-search mistake in the built environment, and it costs firms more than any bidding decision: every campaign points at the homepage.
+The most common paid-search mistake in the built environment is pointing every campaign at the homepage, and it costs firms more than any bidding decision.
 
 It is an understandable instinct. The homepage is the best page on the site. It has the portfolio, the accreditations, the full service list and the strongest design. And it is still the wrong destination, for a reason that has nothing to do with how good it is.
 
@@ -34,15 +34,15 @@ Relevance is not only a conversion issue. It is a cost issue.
 
 Google scores how well your ad, your keyword and your landing page line up. A tightly matched page lifts that score, and a better score means better ad positions at lower cost per click. You end up paying less for traffic that converts more, from the same change.
 
-- **The headline matches the search**, so the visitor knows instantly they are in the right place.
-- **The page covers one decision**, so the content answers the actual question rather than six adjacent ones.
-- **The call to action is specific**, so there is one obvious next step instead of a menu.
+- The headline matches the search, so the visitor knows instantly they are in the right place.
+- The page covers one decision, so the content answers the actual question rather than six adjacent ones.
+- The call to action is specific, so there is one obvious next step instead of a menu.
 
 > A landing page is not a smaller website. It is one argument, made properly.
 
 ## It makes your reporting honest
 
-The quieter benefit is that focused pages tell you where the money is.
+Focused pages also tell you where the money is.
 
 When every campaign lands on the homepage, your reporting collapses into one undifferentiated pile of enquiries. You cannot tell which services are profitable, which are a distraction, or where to put the next thousand pounds.
 
@@ -62,6 +62,6 @@ This is the objection we hear most, and it is based on a false choice.
 
 If you like your website, keep it. Focused landing pages can sit alongside it, on your own domain, matched to your branding, with the campaigns pointed at them instead of the homepage. Your site carries on doing its job for organic search and for people who already know your name.
 
-If your website is the thing holding you back, that is a different conversation and the pages become the beginning of a proper lead-hub build. But it is a choice, not a prerequisite. The aim is to make your marketing work harder, not to replace what already works.
+If your website is the thing holding you back, that is a different conversation and the pages become the beginning of a proper lead-hub build. But it is a choice, not a prerequisite.
 
-One more thing worth saying plainly: these pages have to be fast. Every second of load time costs conversions, and a slow page undoes the relevance you just paid for. Build them light.
+These pages also have to be fast. Every second of load time costs conversions, and a slow page undoes the relevance you just paid for. Build them light.

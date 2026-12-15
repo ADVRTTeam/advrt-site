@@ -13,20 +13,20 @@ takeaways:
   - 'Asbestos is the largest search cluster in built environment compliance, and it splits cleanly into two buyers.'
   - 'Management surveys are bought under a standing legal duty. R&D surveys are bought against a construction programme.'
   - 'They have different urgency, different budgets and different objections, so they need different pages.'
-  - 'The survey is the entry point to removal, air testing and reinspection — price the enquiry accordingly.'
+  - 'The survey is the entry point to removal, air testing and reinspection, so price the enquiry accordingly.'
 ---
 
-Asbestos is the biggest search cluster in built environment compliance. It is also the one where the single most valuable change a firm can make to its website is also the simplest: stop sending two completely different buyers to the same page.
+Asbestos is the biggest search cluster in built environment compliance. It is also the one where the most valuable change a firm can make to its website is the simplest: stop sending two completely different buyers to the same page.
 
 ## The two buyers
 
 **The duty holder.** Someone responsible for a non-domestic building under Regulation 4 of the Control of Asbestos Regulations, who has a standing duty to manage asbestos in it. They may have been doing nothing about it for years. What triggers the search is usually an insurance renewal, a new tenant, a change of managing agent, an incident elsewhere, or a dawning realisation that there is an obligation they have not met.
 
-Their state of mind: uncertain, slightly anxious, often unclear on what the law actually requires of them. Their question is "what do I need to have" before it is "who can do it". Their timescale is soft — weeks, not days — and their budget is operational.
+Their state of mind: uncertain, slightly anxious, often unclear on what the law actually requires of them. Their question is "what do I need to have" before it is "who can do it". Their timescale is soft, weeks rather than days, and their budget is operational.
 
 **The developer or principal contractor.** Someone about to refurbish or demolish, who needs a refurbishment and demolition survey before work can start. They know exactly what they need. They have a programme, and the survey is on the critical path.
 
-Their state of mind: informed, transactional, impatient. Their question is "how fast and how much". Their timescale is hard — often days — and their budget is project money, which behaves completely differently from operational money.
+Their state of mind: informed, transactional, impatient. Their question is "how fast and how much". Their timescale is hard, often days, and their budget is project money, which behaves completely differently from operational money.
 
 These two people share a word. They share almost nothing else.
 
@@ -58,7 +58,7 @@ Each of those is a page, and each page belongs attached to the right parent. Mos
 
 A management survey on a modest commercial building is a few hundred pounds. Judged on that alone, most firms conclude they cannot afford to market it.
 
-That is the wrong unit of account. The survey is the diagnostic. What follows it, with meaningful frequency, is:
+That is the wrong unit of account. The survey is the diagnostic. What often follows it is:
 
 - Removal or encapsulation work, which is an order of magnitude larger.
 - Air testing and clearance certification alongside the removal.
@@ -69,11 +69,11 @@ The first survey is a relationship opening, and for duty holders in particular i
 
 ## Where the competition actually is
 
-Search any asbestos term and the top of the page is dominated by directories, lead aggregators and a handful of national consultancies. Specialist regional firms — often the ones doing the better work — sit well below them.
+Search any asbestos term and the top of the page is dominated by directories, lead aggregators and a handful of national consultancies. Specialist regional firms, often the ones doing the better work, sit well below them.
 
 That is worth understanding properly, because it changes the strategy. You are not trying to out-compete a better asbestos company. You are trying to out-compete a page that was written by someone who has never done a survey, for a buyer who would rather deal with someone who has.
 
-That is a fight you can win on substance. A page that answers the Regulation 4 question properly, written by people who do the work, with real detail about what the survey involves and what it costs, beats a directory listing on every measure except domain authority — and domain authority stops mattering once the query gets specific enough.
+That is a fight you can win on substance. A page that answers the Regulation 4 question properly, written by people who do the work, with real detail about what the survey involves and what it costs, beats a directory listing on every measure except domain authority, and domain authority stops mattering once the query gets specific enough.
 
 Which is the argument for the long tail, and it applies here exactly as it does in [fire safety](/insights/fire-safety-head-term-long-tail).
 

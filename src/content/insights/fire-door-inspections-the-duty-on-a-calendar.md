@@ -36,8 +36,6 @@ Three things follow from that.
 
 ## What they search for
 
-This is where the gap opens up.
-
 Pull the fire safety demand we track and the fire door cluster behaves like every other compliance discipline we run: the obligation and interval questions outnumber the supplier questions, and the supplier questions are the contested ones. People ask whether fire doors need to be inspected, how often, who is allowed to do it, what the inspection involves, what happens if a door fails, and what it costs. They ask these before they ask who to hire, and when they do get to the hiring question, they already have a view of the answer from whoever explained the first part.
 
 The firms competing for this work almost universally answer none of it. Their page is called "Passive Fire Protection" or "Fire Door Services". It lists installation, inspection, maintenance and remediation. It has accreditation logos and a contact form. It does not say that the quarterly duty applies above 11 metres, or that British Standard guidance for non-residential buildings works on a six-month cycle, or that the gap under the door is as important as the strip down the side of it.

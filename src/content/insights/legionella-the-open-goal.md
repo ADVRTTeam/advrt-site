@@ -10,7 +10,7 @@ sectors:
   - 'compliance'
   - 'contractors'
 takeaways:
-  - 'Water hygiene firms rank worse than any other compliance discipline we measure — which means the positions are available.'
+  - 'Water hygiene firms rank worse than any other compliance discipline we measure, which means the positions are available.'
   - 'A large share of searches are from people who do not yet know the duty applies to them.'
   - 'Risk assessment, monitoring and remedial work are three products with three different buyers.'
   - 'The assessment is recurring by design, which makes it unusually good acquisition.'
@@ -40,7 +40,7 @@ Is legionella testing a legal requirement. Do I need a legionella risk assessmen
 
 These are not browsing queries. A landlord asking whether legionella testing is a legal requirement is a landlord who suspects it might be and is worried. A facilities manager asking about review frequency has an assessment on file and is trying to work out whether it has expired.
 
-They convert well, for a reason worth stating plainly: the person who answers the obligation question becomes the obvious person to fix the obligation. There is no comparison stage. The search ends when the question is answered and the booking form is there.
+They convert well, because the person who answers the obligation question becomes the obvious person to fix the obligation. There is no comparison stage. The search ends when the question is answered and the booking form is there.
 
 We looked at this intent split across all the compliance trades in [why price and regulation questions beat "near me"](/insights/price-and-regulation-beat-near-me). Water hygiene is where the effect is strongest, because the proportion of buyers who do not yet know they are buyers is the highest.
 
@@ -48,7 +48,7 @@ We looked at this intent split across all the compliance trades in [why price an
 
 Most water hygiene sites present a single service list. The work actually divides into three, and they are bought by different people for different reasons.
 
-**The risk assessment.** Bought by the duty holder — a landlord, an employer, a managing agent — usually in response to an obligation they have just become aware of. First-time buyers, uncertain, price-sensitive, and the largest group by number.
+**The risk assessment.** Bought by the duty holder (a landlord, an employer, a managing agent), usually in response to an obligation they have just become aware of. First-time buyers, uncertain, price-sensitive, and the largest group by number.
 
 **Ongoing monitoring.** Bought by facilities and maintenance managers who already have an assessment and need the control measures carried out: temperature checks, flushing records, tank inspections. These are contract buyers with an existing programme, often switching from an incumbent.
 
@@ -68,7 +68,7 @@ That is a substantial lifetime value for what is typically a modest first invoic
 
 If you do one thing: build the obligation page.
 
-Not a services page. A page whose only job is to answer, clearly and honestly, whether legionella risk assessment is a legal requirement for the reader — with the distinctions that actually matter. Employer versus landlord. Residential versus commercial. Domestic rental versus HMO. What the duty actually says, and what it does not.
+Not a services page. A page whose only job is to answer, clearly and honestly, whether legionella risk assessment is a legal requirement for the reader, with the distinctions that actually matter. Employer versus landlord. Residential versus commercial. Domestic rental versus HMO. What the duty actually says, and what it does not.
 
 Then a cost page with a real range and the variables that move it. Then review frequency. Then responsibility in leased buildings, which is a genuinely confusing question that almost nobody answers well.
 

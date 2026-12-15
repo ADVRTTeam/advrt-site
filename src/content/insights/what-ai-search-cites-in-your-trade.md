@@ -25,13 +25,13 @@ We track which sources get cited for prompts in the disciplines we work in. The 
 
 For built environment and compliance questions, the cited sources cluster into four groups.
 
-**Official and regulatory sources.** Guidance, legislation, regulator pages. Unsurprising and largely unavailable to you — you are not going to out-cite the regulator on what the regulation says.
+**Official and regulatory sources.** Guidance, legislation, regulator pages. Unsurprising and largely unavailable to you: you are not going to out-cite the regulator on what the regulation says.
 
 **Large national consultancies and the big property firms.** Organisations with substantial, well-structured, genuinely informative content libraries, built over years, on high-authority domains.
 
 **Directories and trade bodies.** Aggregators, membership organisations, comparison sites.
 
-**Occasionally, a specialist firm** — almost always one that happens to have written a clear, direct, well-structured answer to that exact question.
+**Occasionally, a specialist firm**, almost always one that has written a clear, direct, well-structured answer to that exact question.
 
 The firms actually doing the work, who know the subject better than any of the above, are mostly absent. Not because they are judged worse. Because they have not written anything to cite.
 
@@ -39,7 +39,7 @@ The firms actually doing the work, who know the subject better than any of the a
 
 The content that gets cited has a recognisable shape, and it is not the shape of a typical trade website.
 
-It answers the question in the first paragraph, before any context about the company. It uses headings that match how the question is actually asked. It is specific — numbers, intervals, thresholds, codes, consequences — rather than general. It does not bury the answer behind a sales argument. And it is structured clearly enough that a machine reading it can tell which part answers what.
+It answers the question in the first paragraph, before any context about the company. It uses headings that match how the question is actually asked. It is specific rather than general: numbers, intervals, thresholds, codes, consequences. It does not bury the answer behind a sales argument. And it is structured clearly enough that a machine reading it can tell which part answers what.
 
 Most trade service pages do the opposite. They open with positioning, establish credentials, describe the service in general terms, and never state the specific fact someone was asking for. That page may rank reasonably on brand and location terms. It gives an assistant nothing to quote.
 
@@ -61,7 +61,7 @@ That is worth stating plainly, because "AI search optimisation" is being sold as
 
 **Structure it.** Clear headings, short paragraphs, lists where the content is genuinely a list. This helps every reader, human or otherwise.
 
-**Mark up what you can.** Organisation and service markup so your identity and offering are unambiguous. Proper FAQ markup on pages that genuinely answer questions. Author information, so there is a named person with relevant expertise behind the claims — which is why every article here carries a byline rather than appearing from a faceless brand.
+**Mark up what you can.** Organisation and service markup so your identity and offering are unambiguous. Proper FAQ markup on pages that genuinely answer questions. Author information, so there is a named person with relevant expertise behind the claims. That is why every article here carries a byline rather than appearing from a faceless brand.
 
 **Keep it current and date it.** Compliance content goes stale, and stale content stops being cited. A visible last-reviewed date is a trust signal to both audiences.
 

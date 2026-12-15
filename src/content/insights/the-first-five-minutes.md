@@ -15,9 +15,7 @@ takeaways:
   - 'Missed calls are the quietest leak in most firms, and call tracking is what makes them visible.'
 ---
 
-Of all the ways to get more work from the same marketing budget, this is the one that costs nothing and gets ignored most.
-
-Not better ads. Not a redesigned website. Just answering faster.
+Of all the ways to get more work from the same marketing budget, answering faster is the one that costs nothing and gets ignored most.
 
 ## Why speed beats quality
 
@@ -33,9 +31,7 @@ The uncomfortable corollary: if you are slow, you are paying to generate enquiri
 
 ## What "fast" actually means
 
-Not "within one working day". Not "by end of play".
-
-Minutes. The practical target for a live enquiry is a response in under fifteen minutes during working hours, and the firms that win consistently are often inside five.
+It means minutes, not "within one working day" or "by end of play". The practical target for a live enquiry is a response in under fifteen minutes during working hours, and the firms that win consistently are often inside five.
 
 That sounds impossible for a small team already on site all day, and it is, if "response" has to mean a full conversation. It does not.
 
@@ -69,6 +65,6 @@ Call tracking makes this visible: how many calls, how many answered, how long un
 
 One attempt is not follow-up. People are driving, on a roof, in a meeting.
 
-Three or four attempts across the first couple of days, varying the channel — call, then text, then email — will recover a meaningful share of enquiries that a single missed call would have written off. Not pestering. Just acknowledging that busy people are hard to reach, which, given your buyers work in construction and property, they reliably are.
+Three or four attempts across the first couple of days, varying the channel (call, then text, then email), will recover a good number of the enquiries that a single missed call would have written off. Not pestering. Just acknowledging that busy people are hard to reach, which, given your buyers work in construction and property, they reliably are.
 
 None of this requires a bigger budget. It requires deciding that an enquiry is worth five minutes of someone's attention on the day it arrives.

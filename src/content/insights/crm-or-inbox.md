@@ -15,15 +15,13 @@ takeaways:
   - 'Whatever you choose, enquiries must arrive in it automatically with their source attached.'
 ---
 
-There is a particular kind of waste we see regularly: a firm doing six enquiries a week buys an enterprise CRM, spends three months configuring it, and quietly goes back to the inbox because nobody could face the admin.
+There is a particular kind of waste we see regularly: a firm doing six enquiries a week buys an enterprise CRM, spends three months configuring it, and goes back to the inbox because nobody could face the admin.
 
 So let us start from the unfashionable position. An inbox is a legitimate lead handling system. At low volume, with one or two people handling enquiries and a reasonable discipline about flags and folders, it is fast, familiar and free. If that is you, the honest advice is to keep it and spend the money on generating more enquiries instead.
 
-The question is not whether an inbox is sophisticated. It is whether you have outgrown it.
+The question is whether you have outgrown it.
 
 ## Four signs you have
-
-Not vague unease. Specific symptoms.
 
 - **Enquiries get dropped.** Not lost exactly, just never followed up a second time. If you cannot say with confidence that every enquiry from last week got three attempts, the inbox is leaking.
 - **Nobody can see the pipeline but the person holding it.** One person knows which enquiries are live. They go on holiday, or leave, and that knowledge goes with them.

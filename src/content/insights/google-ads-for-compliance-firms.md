@@ -38,7 +38,7 @@ An EPC and a fire risk assessment share almost nothing. Different buyers, differ
 - **Fire risk assessments** are higher-value B2B work with a longer conversation, qualified by premises type, size and occupancy.
 - **Asbestos and legionella** are specialist long-tail searches from buyers who know exactly what they need and will use the right words for it.
 
-Split them out and each one reports separately. Within two months you can see which disciplines are carrying the account and which are quietly eating budget, and move spend accordingly.
+Split them out and each one reports separately. Within two months you can see which disciplines are carrying the account and which are eating budget, and move spend accordingly.
 
 > Pooling your disciplines into one campaign is choosing not to know which of them makes you money.
 

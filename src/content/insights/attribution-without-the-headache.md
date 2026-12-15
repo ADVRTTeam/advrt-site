@@ -52,9 +52,7 @@ Call tracking also surfaces something uncomfortable and useful: missed calls. Mo
 
 ## Close the loop back to the platforms
 
-Here is the step that separates a reporting setup from an optimisation one.
-
-Once you know which enquiries became jobs, that information needs to go back to the ad platforms. Left alone, Google optimises towards whatever you told it to count. Tell it to count form fills and it will find you cheap form fills, including from the work you do not want. Tell it which enquiries became paid instructions, and it starts hunting for more of those.
+Once you know which enquiries became jobs, that information needs to go back to the ad platforms. This is the step that separates a reporting setup from an optimisation one. Left alone, Google optimises towards whatever you told it to count. Tell it to count form fills and it will find you cheap form fills, including from the work you do not want. Tell it which enquiries became paid instructions, and it starts hunting for more of those.
 
 This is the difference between an account that gets cheaper per enquiry and an account that gets cheaper per job. They are not the same direction of travel, and only one of them improves your margin.
 
@@ -69,4 +67,4 @@ A few rules that keep it alive:
 - **Write it down.** What is tracked, where it lands, what each event means. A tracking setup nobody can explain is one page redesign away from silence.
 - **Check it on purpose.** Submit a test enquiry once a month and follow it all the way through. Broken tracking is silent, which is precisely why it stays broken.
 
-None of this is glamorous and all of it compounds. You cannot improve a pipeline you cannot see, and every optimisation decision you make without attribution is a guess wearing a spreadsheet.
+You cannot improve a pipeline you cannot see, and every optimisation decision you make without attribution is a guess wearing a spreadsheet.

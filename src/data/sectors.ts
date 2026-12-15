@@ -236,7 +236,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "How does lead generation work for a surveying business in the UK?",
-        "a": "It starts with a landing page for each instruction type you want more of — Level 2 and Level 3 surveys, valuations, specific defect reports — rather than one generic page. Paid search campaigns are built around those instruction types and your working area, a short qualification step filters out mismatched enquiries before they reach you, and conversion tracking follows each enquiry from the click to the instruction, so you can see what an instruction actually costs. The system is built in around four weeks and handed over, so it keeps working whether or not an agency stays involved."
+        "a": "It starts with a landing page for each instruction type you want more of (Level 2 and Level 3 surveys, valuations, specific defect reports) rather than one generic page. Paid search campaigns are built around those instruction types and your working area. A short qualification step filters out mismatched enquiries before they reach you, and conversion tracking follows each enquiry from the click to the instruction, so you can see what an instruction actually costs. The system is built in around four weeks and handed over, so it keeps working whether or not an agency stays involved."
       },
       {
         "q": "What should a building surveyor look for in a paid search agency?",
@@ -265,7 +265,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -470,7 +470,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -664,7 +664,7 @@ export const sectors: Sector[] = [
         "before": "1.98%",
         "after": "4.17%",
         "delta": "+111%",
-        "note": "Still climbing. Same clicks, same budget — the page simply converts more of them."
+        "note": "Still climbing. Same clicks, same budget. The page simply converts more of them."
       },
       "did": [
         "Landing pages built on the ADVRTISE framework, drawing on what already works in this trade rather than paying to discover it again",
@@ -698,7 +698,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -939,7 +939,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -956,7 +956,7 @@ export const sectors: Sector[] = [
     "metaDescription": "Lead generation for fire protection firms: risk assessments, extinguishers, alarms, emergency lighting and passive fire protection. Exclusive, qualified enquiries.",
     "h1a": "Contracts, not callouts.",
     "h1b": "Compliance that recurs.",
-    "lede": "Lead generation for fire protection companies. Fire risk assessments, extinguisher supply and servicing, alarms and emergency lighting, sprinklers and passive protection — enquiries qualified on premises, scope and renewal date before they reach you.",
+    "lede": "Lead generation for fire protection companies. Fire risk assessments, extinguisher supply and servicing, alarms and emergency lighting, sprinklers and passive protection, with enquiries qualified on premises, scope and renewal date before they reach you.",
     "proof": [
       {
         "n": "49",
@@ -1013,7 +1013,7 @@ export const sectors: Sector[] = [
     },
     "p2a": "Compliance work renews.",
     "p2b": "So should the pipeline.",
-    "pLede": "A fire contract is rarely one job — it is an assessment, then a service schedule, then the remedial work. Work out what the first enquiry is actually worth once it renews.",
+    "pLede": "A fire contract is rarely one job. It is an assessment, then a service schedule, then the remedial work. Work out what the first enquiry is actually worth once it renews.",
     "calc": {
       "kind": "pipeline",
       "unit": "contract",
@@ -1077,7 +1077,7 @@ export const sectors: Sector[] = [
         "name": "Quotation forms",
         "tag": "ADVRTISE / 04",
         "head": "Forms that qualify a contract, not a callout.",
-        "body": "The form asks premises type, floor area, number of units, current provider and renewal date — so you know whether you are quoting a single extinguisher service or a multi-site maintenance contract before you pick up the phone.",
+        "body": "The form asks premises type, floor area, number of units, current provider and renewal date, so you know whether you are quoting a single extinguisher service or a multi-site maintenance contract before you pick up the phone.",
         "points": [
           "Premises type, size and occupancy asked up front",
           "Current provider and renewal date captured",
@@ -1164,7 +1164,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "Most of our work is recurring. Is paid search worth it?",
-        "a": "That is the argument for it, not against. If a first contract renews for years, you can afford to pay more for the enquiry than a firm selling one-off jobs — and the maths section above is how we work out how much."
+        "a": "That is the argument for it, not against. If a first contract renews for years, you can afford to pay more for the enquiry than a firm selling one-off jobs. The maths section above is how we work out how much."
       },
       {
         "q": "How do you keep domestic callouts out?",
@@ -1180,7 +1180,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -1421,7 +1421,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],
@@ -1626,7 +1626,7 @@ export const sectors: Sector[] = [
       },
       {
         "q": "What does it cost?",
-        "a": "Every build is scoped to your firm, your patch and the work you want more of, so everything is bespoke. Start an enquiry and we'll come back with a plan and a number.",
+        "a": "Every build is scoped to your firm, your patch and the work you want more of, so there is no price list. Start an enquiry and we'll come back with a plan and a number.",
         "link": true
       }
     ],

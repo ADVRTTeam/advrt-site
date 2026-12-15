@@ -45,11 +45,11 @@ The pattern we see is consistent enough to be predictable.
 
 **Nobody picked the target.** This is the big one. The pages rank by accident. No one sat down, looked at what buyers type, and decided which phrases this firm intends to own. So the site competes everywhere and wins nowhere.
 
-**The competition is thinner than anyone believes.** In several of the disciplines we track, the firms ranking above our brands are directories, national franchises and content aggregators — not specialist operators. The actual specialists, the ones who do the work well, are below them. That is an opportunity, not a verdict.
+**The competition is thinner than anyone believes.** In several of the disciplines we track, the firms ranking above our brands are directories, national franchises and content aggregators, not specialist operators. The actual specialists, the ones who do the work well, are below them. That is an opportunity, not a verdict.
 
 ## The demand is not where most firms look for it
 
-When a trade firm does decide to take search seriously, the instinct is almost always to chase the obvious transactional phrase — the service plus a town. "Asbestos survey Manchester." "Fire risk assessment Leeds."
+When a trade firm does decide to take search seriously, the instinct is almost always to chase the obvious transactional phrase: the service plus a town. "Asbestos survey Manchester." "Fire risk assessment Leeds."
 
 Those terms are real, and they are also the most contested, most expensive and smallest part of the picture.
 
@@ -57,7 +57,7 @@ Across the compliance disciplines we run, two kinds of query consistently outnum
 
 **Price and cost questions.** What does a legionella risk assessment cost. How much is a commercial EPC. What should I expect to pay for an asbestos refurbishment and demolition survey. These are buyers in the room with the budget conversation.
 
-**Obligation questions.** Is legionella testing a legal requirement. How often does a fire risk assessment need reviewing. Do I need a TM44 inspection. These are buyers who do not yet know they are obliged — which means they do not yet know they need you.
+**Obligation questions.** Is legionella testing a legal requirement. How often does a fire risk assessment need reviewing. Do I need a TM44 inspection. These are buyers who do not yet know they are obliged, which means they do not yet know they need you.
 
 Both cluster rank far worse than the "near me" terms on the sites we track, which tells you something useful: more people are asking, and fewer firms are answering. We wrote about that split in more detail in [why price and regulation questions beat "near me"](/insights/price-and-regulation-beat-near-me).
 
@@ -71,7 +71,7 @@ It is rarely a budget problem and it is almost never a "more content" problem. I
 
 **Answer the question in the first screen.** Not after the company history. If the query is a cost question, there should be a number or a range near the top, with the honest caveats underneath. Firms resist this because pricing feels like a competitive disclosure. It is not. It is the reason the buyer clicked, and withholding it sends them back to the results page to click the firm that did answer.
 
-**Give the page somewhere to go.** An answer page that ends in a full stop converts nothing. It needs an obvious, low-friction next step that matches where the buyer is — usually a specific quote request for that specific service, not a general contact form.
+**Give the page somewhere to go.** An answer page that ends in a full stop converts nothing. It needs an obvious, low-friction next step that matches where the buyer is, usually a specific quote request for that specific service, not a general contact form.
 
 **Then measure the position, not the traffic.** When a page is new, traffic is a lagging indicator and a demoralising one. Position is the leading indicator. A page that moves from forty to fifteen has done most of the hard work even though the clicks have barely moved, because the move from fifteen to five is far shorter than the one it has already made.
 
