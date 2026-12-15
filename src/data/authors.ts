@@ -41,9 +41,9 @@ export const authors: Author[] = [
     photoAlt: 'Jack, founder of ADVRT',
     bio:
       'Lead generation specialist and Google Partner. Jack founded ADVRT and ' +
-      'co-founded multiple lead generation brands across the built environment, ' +
-      'proving campaigns in the field before any client budget is involved. The ' +
-      'data, findings and results from those brands feed every client build.',
+      'co-founded several lead generation brands across the built environment, ' +
+      'where campaigns are proven in the field before any client budget is ' +
+      'involved. What those brands learn feeds every client build.',
     credentials: 'Founder of ADVRT · Lead generation specialist · Google Partner',
     sameAs: ['https://www.linkedin.com/in/jackadvrt/'],
   },

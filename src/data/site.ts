@@ -8,7 +8,7 @@ export const site = {
   legalName: 'ADVRT Marketing Ltd',
   tagline: 'Marketing for the built environment',
   description:
-    'The specialist growth partner for surveyors, contractors, compliance firms, training providers and the wider built environment.',
+    'Specialist lead generation and paid search for surveyors, contractors, compliance firms, training providers and the wider built environment.',
   email: 'team@advrt.co.uk',
   phone: '0800 689 3759',
   phoneHref: 'tel:+448006893759',
