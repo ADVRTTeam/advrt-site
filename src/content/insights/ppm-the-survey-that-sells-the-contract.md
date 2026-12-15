@@ -28,7 +28,7 @@ PPM queries sit well down the volume table compared with asbestos or fire. "Plan
 
 They are also, per enquiry, among the most valuable things in the built environment. A single PPM contract on a commercial portfolio can be worth more than a year of reactive work. Judging this cluster by volume is the standard mistake; judged by pipeline value it is near the top.
 
-Which means the normal advice — chase volume, optimise cost per lead — is exactly wrong here. A handful of enquiries a quarter, properly handled, is the whole programme.
+Which means the normal advice, to chase volume and optimise cost per lead, is exactly wrong here. A handful of enquiries a quarter, properly handled, is the whole programme.
 
 ## Who is searching, and why now
 
@@ -84,4 +84,4 @@ A same-day response to a PPM enquiry is worth more than a same-day response to a
 
 Low volume, high value, incumbent to displace, survey as the hinge. Build the page for a switching decision rather than a booking, qualify hard in the form so the survey goes where it is worth going, and answer fast.
 
-PPM also belongs to a broader pattern worth understanding if you sell anything on a contract rather than by the job — [marketing a service nobody searches for twice](/insights/marketing-a-contract-not-a-job).
+PPM also belongs to a broader pattern, worth understanding if you sell anything on a contract rather than by the job: [marketing a service nobody searches for twice](/insights/marketing-a-contract-not-a-job).

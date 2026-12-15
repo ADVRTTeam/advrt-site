@@ -50,7 +50,7 @@ A passive fire contractor that wants the building-owner market needs pages writt
 
 A compartmentation survey page that explains what gets inspected, what the report contains, how long it takes in an occupied building and what it costs as a range, with the honest caveat that the range depends on the building. A remediation page that explains how the work is sequenced, what disruption looks like for residents, and what the client receives at the end. A page on third-party certification that explains, in plain English, what the schemes certify and why a responsible person should care, because that is the question they are actually asking when they type the scheme's name. A higher-risk building page that speaks the language of the Act and the regulator, because the people managing those buildings have learned that language fast and will trust a contractor who speaks it back.
 
-Each page links to the next, because the buyer's journey runs survey, report, remediation, record, and a site that follows that order is one the buyer will follow too. We set out the method in [one page per service](/insights/one-page-per-service), and in fire it is closer to one page per step.
+Each page links to the next, because the buyer moves through survey, report, remediation, record, and a site that follows that order is one the buyer will follow too. We set out the method in [one page per service](/insights/one-page-per-service), and in fire it is closer to one page per step.
 
 ## What the enquiry is worth
 

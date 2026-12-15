@@ -20,8 +20,6 @@ Ask a practice how it wins work and the answer is referrals. Ask how it wants to
 
 Lead generation for architects has a bad name in the profession for two reasons. The platforms that sell "architect leads" resell the same homeowner to four practices at once, which is a race to the lowest fee. And the agencies that run paid search for practices tend to build it the way they would for a plumber, which fills the inbox with porch extensions. Neither is what a practice means by a better enquiry.
 
-This piece is about what a better enquiry actually is, which searches produce it, and how to build a pipeline that turns the rest away before they cost you an afternoon.
-
 ## What does a good enquiry look like?
 
 It has four things, and the brief form should ask for all of them.
