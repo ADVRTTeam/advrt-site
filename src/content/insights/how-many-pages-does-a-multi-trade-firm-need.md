@@ -29,9 +29,9 @@ Split a service onto its own page when at least two of these are true:
 
 **It has a different trigger.** What causes the search. A statutory deadline, a property transaction, a failed inspection, a programme start, a leak. Two services triggered by completely different events are two pages, because the page has to speak to the event.
 
-**It has a different budget and decision process.** Operational spend approved by one person behaves differently from project spend that goes through procurement. The page for the second needs things — timescales, references, process detail — that the first does not.
+**It has a different budget and decision process.** Operational spend approved by one person behaves differently from project spend that goes through procurement. The page for the second needs things the first does not: timescales, references, process detail.
 
-**It has meaningfully different search demand.** People search for it in its own words, in reasonable numbers, with commercial intent.
+**It has search demand of its own.** People search for it in its own words, in reasonable numbers, with commercial intent.
 
 Two or more: split it. One or none: do not.
 
@@ -39,9 +39,9 @@ Two or more: split it. One or none: do not.
 
 The failure mode is splitting on vocabulary rather than on substance.
 
-If "damp proofing" and "damp proof course installation" are the same work, bought by the same person, triggered by the same thing, they are one page that happens to use both phrases naturally. Two pages here means two half-pages, each with half the content, half the links and half the authority, competing against each other for the same results. Search engines pick one — often the wrong one — and both underperform.
+If "damp proofing" and "damp proof course installation" are the same work, bought by the same person, triggered by the same thing, they are one page that happens to use both phrases naturally. Two pages here means two half-pages, each with half the content, half the links and half the authority, competing against each other for the same results. Search engines pick one, often the wrong one, and both underperform.
 
-The honest signal is simple. If you cannot write eight hundred genuinely distinct words about the service without repeating the parent page, it is not a page. It is a section.
+If you cannot write eight hundred genuinely distinct words about the service without repeating the parent page, it is not a page. It is a section.
 
 ## Split on buyer, not on service name
 
@@ -61,7 +61,7 @@ For most specialist firms, this:
 
 **A child page per service that passes the test.** Usually three to six per discipline, not twelve.
 
-**A question page per real question.** Short, direct, genuinely answering a thing people ask, linking into whichever service page resolves it. These are cheap to write, they rank quickly because almost nobody competes for them, and they feed the pages that convert. This is where most of the available traffic actually is — see [price and regulation questions](/insights/price-and-regulation-beat-near-me).
+**A question page per real question.** Short, direct, genuinely answering a thing people ask, linking into whichever service page resolves it. These are cheap to write, they rank quickly because almost nobody competes for them, and they feed the pages that convert. This is where most of the available traffic actually is, as [price and regulation questions](/insights/price-and-regulation-beat-near-me) shows.
 
 **A buyer page where you serve clearly distinct audiences.** For landlords. For main contractors. For managing agents.
 

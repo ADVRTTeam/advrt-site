@@ -20,7 +20,7 @@ Of the fire protection disciplines we track, extinguishers produce the oddest-lo
 
 Which extinguisher for an electrical fire. What the yellow band is for. How many types there are. What class a kitchen fire is. How long an extinguisher lasts. Hundreds of phrasings of the same half-dozen questions, asked by office managers, landlords, school caretakers, new business owners and the occasional student.
 
-The instinct of most fire protection firms is to dismiss this as noise, and to point their one extinguisher page at the handful of people typing "fire extinguisher supplier" or "fire extinguisher servicing near me". That instinct is understandable and it is wrong, for a reason the rest of this piece sets out. The colour question is not noise. It is the top of a funnel that ends in a service contract, and almost nobody in the trade is standing at the top of it.
+The instinct of most fire protection firms is to dismiss this as noise, and to point their one extinguisher page at the handful of people typing "fire extinguisher supplier" or "fire extinguisher servicing near me". That instinct is understandable and it is wrong. The colour question is not noise. It is the top of a funnel that ends in a service contract, and almost nobody in the trade is standing at the top of it.
 
 ## What the buyer is actually doing
 
@@ -32,7 +32,7 @@ We have made this argument across every compliance discipline in [why price and 
 
 ## The obligation behind the colour chart
 
-This is the part most extinguisher pages miss entirely. The colours are not trivia. They sit on top of a maintenance regime with fixed intervals, written into British Standards, which the responsible person is obliged to follow and almost never knows about.
+Most extinguisher pages miss this entirely. The colours are not trivia. They sit on top of a maintenance regime with fixed intervals, written into British Standards, which the responsible person is obliged to follow and almost never knows about.
 
 **Selection.** BS 5306-8 covers which extinguishers a premises needs, how many and where. Water and foam for Class A, foam for Class B liquids, powder where gas or mixed risks are present, CO2 for electrical equipment, wet chemical for Class F cooking oils. The colour band on a red body tells you which is which: cream for foam, blue for powder, black for CO2, yellow for wet chemical. The person asking "what is the yellow band for" is asking a BS 5306-8 question without knowing it.
 
@@ -50,7 +50,7 @@ Lay those five facts out plainly and you have answered the colour question, the 
 
 Look at the extinguisher page of almost any fire protection firm and it is a product page. Photographs of red cylinders. A list of types. Supply, installation, servicing and maintenance as bullet points. Accreditation logos. A quote form.
 
-That page contains none of the answers above. So it cannot rank for the questions, because it does not contain them. It can only rank for the supplier phrase, where it is up against national service companies, online retailers and directories. For most regional firms that is page three, and page three is not a ranking in any sense that produces work. We have written about that at length in [ranking without traffic](/insights/ranking-without-traffic).
+That page contains none of the answers above, so it cannot rank for the questions. It can only rank for the supplier phrase, where it is up against national service companies, online retailers and directories. For most regional firms that is page three, and page three is not a ranking in any sense that produces work. We have written about that at length in [ranking without traffic](/insights/ranking-without-traffic).
 
 The retailers, meanwhile, often do answer the colour question, because it sells extinguishers. They do not service them. So the buyer learns what to buy from a website that sells hardware, buys it online, and then discovers a year later that someone is supposed to have been servicing it. That is the moment a servicing firm could have owned from the start.
 

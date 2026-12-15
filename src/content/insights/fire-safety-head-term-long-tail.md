@@ -11,20 +11,20 @@ sectors:
   - 'compliance'
 takeaways:
   - 'Fire safety has the widest spread of distinct search phrases of any compliance discipline we track.'
-  - 'The head term is competitive. The tail — servicing intervals, extinguisher types, review frequency, cost — is wide open.'
+  - 'The head term is competitive. The tail is wide open: servicing intervals, extinguisher types, review frequency, cost.'
   - 'One assessment is the front door to a service schedule and remedial work, so the first enquiry is worth far more than the job.'
   - 'Structure the site around the obligation questions, not the service list.'
 ---
 
-Fire protection is the broadest search landscape in built environment compliance, and the one where the gap between how buyers search and how firms present themselves is widest.
+Fire protection has the broadest search demand in built environment compliance, and the widest gap between how buyers search and how firms present themselves.
 
-It is also, commercially, the best-shaped work in the sector. A fire risk assessment is rarely a single transaction. It produces findings, the findings produce remedial work, the remedial work produces a service schedule, and the schedule renews. The enquiry at the front of that chain is worth a multiple of the assessment fee — which changes what you can afford to pay for it, and how hard it is worth working to win it.
+It is also, commercially, the best-shaped work in the sector. A fire risk assessment is rarely a single transaction. It produces findings, the findings produce remedial work, the remedial work produces a service schedule, and the schedule renews. The enquiry at the front of that chain is worth a multiple of the assessment fee, which changes what you can afford to pay for it and how hard it is worth working to win it.
 
 ## The shape of the demand
 
 Run the queries for any fire protection business and you find the same structure.
 
-There is one dominant head term — "fire risk assessment" and its close variants — which carries more volume than everything else combined and attracts every national provider, every directory and every franchise. Competing there directly, from a standing start, is a long and expensive project.
+There is one dominant head term, "fire risk assessment" and its close variants, which carries more volume than everything else combined and attracts every national provider, every directory and every franchise. Competing there directly, from a standing start, is a long and expensive project.
 
 Behind it sits an extraordinarily wide tail. Hundreds of distinct phrasings, each individually small, covering:
 
@@ -53,7 +53,7 @@ Layer the obligation questions over the service pages.
 
 **One page per service**, as the commercial destination. Each one specific, each one with its own enquiry route, each one written for the buyer of that service rather than for a general audience. A facilities manager renewing an extinguisher contract and a responsible person commissioning a first assessment are different people with different anxieties.
 
-**One page per real question**, feeding into them. Short, direct, genuinely answering the thing asked, and linking into the relevant service page as the obvious next step. The page that explains review intervals should make it effortless to book the review.
+**One page per real question**, feeding into them. Short, direct, genuinely answering the thing asked, and linking into the relevant service page as the obvious next step. The page that explains review intervals should make it easy to book the review.
 
 **Separate the buyers, not just the services.** Fire work is bought by duty holders, facilities managers, managing agents and main contractors, and they do not search the same way or care about the same things. Where two buyers want the same service for different reasons, that is often two pages, not one. There is a fuller argument for that in [how many pages a multi-trade firm actually needs](/insights/how-many-pages-does-a-multi-trade-firm-need).
 
@@ -67,7 +67,7 @@ The second is mostly imagined. Competitors already know your pricing. Buyers who
 
 ## What the first enquiry is actually worth
 
-This is the part worth working out before you decide what to spend.
+Work this out before you decide what to spend.
 
 Take the assessment fee. Add the proportion of assessments that convert into remedial work, and what that work averages. Add the proportion that convert into a service contract, and the contract value. Then multiply the contract by its realistic life, because a fire service contract that renews for five years is five years of revenue from one enquiry.
 
