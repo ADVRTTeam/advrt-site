@@ -23,7 +23,7 @@ The first part is true. A three-field form will get more submissions than a twel
 
 Picture the enquiry a minimal form produces. Name, phone number, maybe "I need a survey".
 
-You cannot price it. You cannot judge whether you want it. You cannot tell if the property is in your patch, whether the budget is realistic, or whether this is urgent or idle curiosity. So someone calls to find out, and that call is pure cost whether the job is any good or not.
+You cannot price it or judge whether you want it. You cannot tell if the property is in your patch, whether the budget is realistic, or whether this is urgent or idle curiosity. So someone calls to find out, and that call is pure cost whether the job is any good or not.
 
 Now count what happens across a month of those. The form did not qualify anything. It just moved the qualifying onto your team, one phone call at a time, and called it a conversion.
 
@@ -33,7 +33,7 @@ Now count what happens across a month of those. The form did not qualify anythin
 
 The resolution is not a longer form. It is a form in two parts.
 
-**Stage one** asks for the minimum: name, email, phone. That is the commitment point, and keeping it light is why conversion holds up. Critically, this is submitted and recorded. If they go no further, you still have the enquiry.
+**Stage one** asks for the minimum: name, email, phone. That is the commitment point, and keeping it light is why conversion holds up. Stage one is submitted and recorded on its own. If they go no further, you still have the enquiry.
 
 **Stage two** asks the qualifying questions, on the next screen, once they are already invested: property type, approximate value, location, timescale, scope, budget range.
 

@@ -56,12 +56,12 @@ That intent shows up everywhere downstream: they answer the phone, they've usual
 Three moves, in order:
 
 - **Track attribution properly.** Every enquiry should carry its source with it: which campaign, which page, which search. If your tracking can't trace an instruction back to the click that started it, fix that before spending another pound.
-- **Make your forms do the qualifying.** A two-stage quotation form that captures property type, value, location and timescale hands you everything you need to price the job, and quietly filters out the work you don't want.
+- **Make your forms do the qualifying.** A two-stage quotation form that captures property type, value, location and timescale hands you everything you need to price the job, and filters out the work you don't want.
 - **Answer fast.** Whatever your channel mix, response speed is the cheapest conversion upgrade there is. Minutes, not hours.
 
 ## What good looks like
 
-When the whole system is built this way, the first months speak for themselves. These are first-month enquiry counts from three of our surveying clients, each with their own pages, their own campaigns and their own tracking:
+These are first-month enquiry counts from three of our surveying clients, each with their own pages, their own campaigns and their own tracking:
 
 <div class="statrow">
   <div class="stat"><b>49</b><span>Huxley Surveyors · London &amp; Brighton · ground-up build</span></div>
@@ -71,4 +71,4 @@ When the whole system is built this way, the first months speak for themselves. 
 
 Every one of those enquiries was exclusive, tracked to its source, and answered by the firm that owns the pipeline. That's the difference between buying leads and building an asset.
 
-What would your version cost? Honest answer: it's bespoke, because your fees, your patch and your capacity aren't anyone else's. The brief takes two minutes and gets you a real number.
+What would your version cost? Honest answer: it's priced per firm, because your fees, your patch and your capacity aren't anyone else's. The brief takes two minutes and gets you a real number.

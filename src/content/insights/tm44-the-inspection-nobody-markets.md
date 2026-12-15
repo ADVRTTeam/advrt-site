@@ -18,7 +18,7 @@ takeaways:
 
 If you install, maintain or inspect air conditioning in the UK, there is a legal obligation sitting next to your business that generates steady search demand and that almost no firm markets against properly.
 
-TM44 — the air conditioning energy assessment required under the Energy Performance of Buildings Regulations — applies to every system with an effective rated output over 12kW. It must be carried out by an accredited assessor, at least every five years, and the report must be lodged. It applies to a very large number of commercial buildings, and a meaningful proportion of them are not compliant, usually because nobody told the owner.
+TM44, the air conditioning energy assessment required under the Energy Performance of Buildings Regulations, applies to every system with an effective rated output over 12kW. It must be carried out by an accredited assessor, at least every five years, and the report must be lodged. It applies to a very large number of commercial buildings, and a fair proportion of them are not compliant, usually because nobody told the owner.
 
 That last point is the whole opportunity.
 
@@ -32,9 +32,7 @@ For a marketing programme, that is close to ideal. It means the pipeline you bui
 
 ## The buyers do not know they are buyers
 
-Here is where most firms get the strategy wrong.
-
-The instinct is to target the transactional phrase — "TM44 inspection" plus a place name — and compete for the people already looking to book one. Those people exist and they are worth having. They are also the smallest and most contested slice.
+Most firms get the strategy wrong here. The instinct is to target the transactional phrase, "TM44 inspection" plus a place name, and compete for the people already looking to book one. Those people exist and they are worth having. They are also the smallest and most contested slice.
 
 The larger group is searching to find out whether this applies to them at all. They have been sent a letter, or asked for a certificate by a prospective tenant, or had a notice from the local authority, and they are trying to understand an obligation they did not know existed. They type questions:
 
@@ -46,7 +44,7 @@ The larger group is searching to find out whether this applies to them at all. T
 
 Every one of those is a buyer. None of them is yet searching for a supplier. And the firm that answers the question is overwhelmingly likely to be the firm that gets the booking, because the buyer has no reason to go back to the results page once their question is resolved and a booking form is in front of them.
 
-This is the same pattern we see across compliance work generally — [price and obligation questions outnumber "who do I hire" searches by a wide margin](/insights/price-and-regulation-beat-near-me) — and TM44 is one of its clearest examples.
+This is the same pattern we see across compliance work generally, where [price and obligation questions outnumber "who do I hire" searches by a wide margin](/insights/price-and-regulation-beat-near-me), and TM44 is one of its clearest examples.
 
 ## Why so few firms compete here
 
@@ -56,7 +54,7 @@ Three reasons, all of them structural rather than strategic.
 
 **The accreditation is a barrier, so the market feels captive.** It is not. Accredited assessors are findable; buyers just do not know how to find them, which means they find whoever ranks.
 
-**Nobody has done the arithmetic on what the inspection leads to.** Which brings us to the actual argument.
+**Nobody has done the arithmetic on what the inspection leads to.**
 
 ## The inspection is not the product
 
@@ -64,7 +62,7 @@ A TM44 assessment puts an accredited engineer inside a commercial building, with
 
 That is the best-qualified maintenance lead it is possible to generate. You know the kit, you know the condition, you know the owner responds to obligations, and you have a documented reason to recommend work.
 
-Priced as an inspection, TM44 is marginal. Priced as acquisition for the maintenance contract — which is recurring, multi-year and far higher margin — it is one of the cheapest routes into a commercial building that exists in the trade.
+Priced as an inspection, TM44 is marginal. Priced as acquisition for the maintenance contract, which is recurring, multi-year and far higher margin, it is one of the cheapest routes into a commercial building that exists in the trade.
 
 Run the numbers before you decide what a TM44 enquiry is worth to you. Inspection fee, plus the proportion that convert to remedial work, plus the proportion that convert to a service contract, times the realistic contract life. The figure that comes out is usually several times what firms assume, and it is the figure that should set the budget.
 
@@ -72,7 +70,7 @@ Run the numbers before you decide what a TM44 enquiry is worth to you. Inspectio
 
 **A page for the obligation, not the service.** Its job is to answer "does this apply to me", clearly, in the first screen, with the 12kW threshold and the five-year cycle stated plainly. Then the consequences of non-compliance, honestly and without scaremongering. Then what an inspection involves and what it costs.
 
-**A cost section with a real range.** The single most searched variant after the obligation question is the price one. A range with the variables that move it — number of systems, building size, travel — answers it.
+**A cost section with a real range.** The single most searched variant after the obligation question is the price one. A range with the variables that move it (number of systems, building size, travel) answers it.
 
 **A booking route that matches the moment.** The buyer has just learned they are obliged and non-compliant. They want it dealt with. A short form asking for postcode, rough system count and a contact, with a clear "we will confirm within one working day", converts far better than a general enquiry form. More on that in [quotation forms that qualify](/insights/quotation-forms-that-qualify).
 
