@@ -17,7 +17,7 @@ takeaways:
 
 Every firm in the built environment has had the same conversation. Someone signs up to a lead portal, the enquiries arrive, and for a month or two it feels like a solved problem. Then the win rate gets examined and the mood changes.
 
-This is not an argument that comparison sites are a scam. They are a real channel with real advantages. It is an argument that they are a different product from an owned pipeline, and that firms routinely compare the two on the wrong number.
+Comparison sites are not a scam. They are a real channel with real advantages. But they are a different product from an owned pipeline, and firms routinely compare the two on the wrong number.
 
 ## What you are actually buying
 
@@ -39,7 +39,7 @@ Divide what you pay by the jobs you actually win, not the enquiries you receive.
 
 > Nobody loses work to a better surveyor. They lose it to a faster one.
 
-The second cost is quieter and it lands on your team. Eleven unsuccessful call-backs is a morning gone. That time does not appear on any invoice, but it is the most expensive thing in the whole exercise.
+The second cost lands on your team. Eleven unsuccessful call-backs is a morning gone. That time does not appear on any invoice, but it is the most expensive thing in the whole exercise.
 
 <div class="ctarow">
   <div>

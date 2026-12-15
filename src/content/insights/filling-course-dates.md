@@ -28,9 +28,9 @@ It works, in the sense that enquiries arrive. But it ignores the only variable t
 
 A date-led account inverts that. Spend follows the gaps:
 
-- **Courses with empty seats and a near date get pushed hard.** Urgency is real and worth paying for.
-- **Courses that are nearly full ease off.** Why pay to create a waiting list?
-- **Courses that are full come off entirely**, until the next date opens.
+- Courses with empty seats and a near date get pushed hard. Urgency is real and worth paying for.
+- Courses that are nearly full ease off. Why pay to create a waiting list?
+- Courses that are full come off entirely, until the next date opens.
 
 This takes a feed of your fill rates and a willingness to move budget weekly rather than quarterly. In return, you stop paying to advertise things you cannot sell.
 

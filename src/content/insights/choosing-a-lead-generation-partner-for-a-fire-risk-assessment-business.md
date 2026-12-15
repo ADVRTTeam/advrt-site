@@ -24,7 +24,7 @@ We sell this service, so read what follows knowing that. These are the questions
 
 Not your sector. Your buyer. For a fire risk assessment it is the responsible person under the Fire Safety Order, which in practice means a landlord, a managing agent, a facilities manager, a school bursar, a care home manager or the owner of a small business, and almost never someone who thinks of themselves as a buyer of fire safety. For alarm and emergency lighting work it is a facilities manager or a main contractor. For passive protection it is increasingly a housing association or a building owner under Building Safety Act duties.
 
-Each of those people is prompted by a different event. A renewal date. A failed inspection. A new lease. An insurer's condition. Since October 2023 the Building Safety Act has required every fire risk assessment to be recorded in full rather than only its significant findings, which has sent a wave of responsible persons back to their last assessment and found it wanting. An agency that understands the trigger can build the page and the ad around it. One that does not will build a campaign for "fire safety" and fill your inbox with students and people asking which extinguisher colour is which.
+Each of those people is prompted by a different event: a renewal date, a failed inspection, a new lease, an insurer's condition. Since October 2023 the Building Safety Act has required every fire risk assessment to be recorded in full rather than only its significant findings, which has sent a wave of responsible persons back to their last assessment and found it wanting. An agency that understands the trigger can build the page and the ad around it. One that does not will build a campaign for "fire safety" and fill your inbox with students and people asking which extinguisher colour is which.
 
 Listen for specifics about the person and the moment. If the answer is generic, the agency intends to learn your buyer on your budget.
 
@@ -46,7 +46,7 @@ This is the question most agencies get wrong, because they have never worked in 
 
 A fire risk assessment is the start of a relationship, not the whole of it. It is reviewed, typically annually, and whenever the premises changes. It produces an action plan, and the action plan produces remedial work: doors, signage, emergency lighting, compartmentation. It often leads to a service contract for extinguishers and alarms on the same site. We wrote about the general principle in [recurring contracts: marketing a service nobody searches for twice](/insights/marketing-a-contract-not-a-job), and fire is the clearest example of it in the built environment.
 
-A partner who values an enquiry at the assessment fee will under-bid and under-build, because at that number the arithmetic rarely works. One who values it at what the site becomes over three years will build something that can afford to win. Ask which number they are using. 
+A partner who values an enquiry at the assessment fee will under-bid and under-build, because at that number the arithmetic rarely works. One who values it at what the site becomes over three years will build something that can afford to win. Ask which number they are using.
 
 ## Will my enquiries be shared?
 
@@ -56,9 +56,10 @@ The question to ask is simple: when an enquiry arrives, does anyone else receive
 
 ## Who owns the account, the pages and the phone number?
 
-The ad account, the landing pages, the tracking and the conversion data are the pipeline. If they sit in the agency's accounts, then the day you leave, the pipeline leaves with you. The campaign history that makes the bidding efficient, the negative keyword lists built over months, the pages that convert and the phone numbers on them: gone, or held during a notice period.
+The ad account, the landing pages, the tracking and the conversion data are the pipeline. If they sit in the agency's accounts, then the day you leave, the pipeline stays behind. The campaign history that makes the bidding efficient, the negative keyword lists built over months, the pages that convert and the phone numbers on them: gone, or held during a notice period.
 
-The right answer is that everything is built in accounts you own, with the agency given access that you can withdraw without breaking anything. Ask whose name is on each. 
+The right answer is that everything is built in accounts you own, with the agency given access that you can withdraw without breaking anything. Ask whose name is on each.
+
 ## How do you handle the phone?
 
 Responsible persons ring. A facilities manager with an insurer's deadline does not fill in a form and wait; they call, and they call the first firm that answers. If the proposal does not include call tracking that ties each call to the search and the page that produced it, a large share of your results will be invisible to both of you, and the partner will be optimising towards the enquiries they can see rather than the ones you actually win. The mechanics are in [attribution without the headache](/insights/attribution-without-the-headache). In duty-driven work, [speed of answer](/insights/the-first-five-minutes) decides who gets the job more often than price does.
