@@ -31,7 +31,7 @@ Strip the noise away and your pipeline runs on three figures:
 
 - **Cost per enquiry.** Everything you spend on a channel in a month, divided by the enquiries it produced. Not clicks. Enquiries.
 - **Enquiry-to-instruction rate.** Of those enquiries, how many became booked jobs? This is where shared and exclusive leads part company.
-- **Average fee.** What an instruction is worth to you, by survey type. A Level 3 on a period property is not a Level 2 on a flat.
+- **Average fee.** What an instruction is worth to you, by survey type. A Level 3 on a period property is not a Level 2 on a flat, and a commercial instruction that tends to repeat, such as [dilapidations work for a landlord or managing agent](/insights/dilapidations-the-surveying-instruction-with-a-deadline-built-in), is a different calculation again.
 
 Put them together and you get cost per instruction. As an illustration: say a channel gives you enquiries at £30 each and you convert one in five. Your instructions cost £150. A "cheaper" channel at £18 an enquiry where you convert one in twelve is costing you £216 a job, plus the hours your team spent chasing the other eleven. The cheap channel is the expensive one.
 
