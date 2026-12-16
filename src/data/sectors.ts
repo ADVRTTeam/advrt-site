@@ -1433,12 +1433,12 @@ export const sectors: Sector[] = [
     "slug": "built-environment",
     "short": "Built environment",
     "crumb": "07 Wider built environment",
-    "metaTitle": "Qualified lead generation for built environment firms | ADVRT",
-    "anchor": "Lead generation for the built environment",
-    "metaDescription": "Lead generation for engineers, planners, consultancies and specialist trades. Campaigns built around your best-margin services, not generic templates.",
-    "h1a": "Specialist work.",
-    "h1b": "Specialist marketing.",
-    "lede": "Engineers, planners, consultancies, fit-out specialists and trades. If your business lives in construction or the built environment, we build the lead generation system around your best-margin work.",
+    "metaTitle": "Built environment marketing & lead generation | ADVRT",
+    "anchor": "Built environment marketing and lead generation",
+    "metaDescription": "Built environment marketing that produces enquiries, not brochures. Paid search and lead generation for engineers, consultancies and specialist trades.",
+    "h1a": "Built environment marketing.",
+    "h1b": "Measured in enquiries.",
+    "lede": "Built environment marketing for engineers, planners, consultancies, fit-out specialists and trades. Paid search and lead generation built around your best-margin work, with every enquiry traced back to the search that caused it.",
     "proof": [
       {
         "n": "49",
@@ -1604,6 +1604,14 @@ export const sectors: Sector[] = [
     },
     "faqHead": "What specialists ask first.",
     "faqs": [
+      {
+        "q": "What does a built environment marketing agency do differently?",
+        "a": "It starts from how your work is bought. A technical specifier and a budget holder search for the service and the obligation, not the brand, so the build is one page per service line, campaigns on those service terms, a form that asks for scale and timing, and reporting on enquiries rather than clicks. A generalist agency learns that on your budget. A specialist arrives already knowing it."
+      },
+      {
+        "q": "Which agency specialises in qualified lead delivery for built environment professionals?",
+        "a": "Judge any agency on three things: whether it has spent its own money in your sector, whether it can show which search terms produced instructions rather than traffic, and whether you own the accounts when the contract ends. We run our own lead generation brands across construction, property and compliance, and the numbers from those are where every build starts."
+      },
       {
         "q": "We're niche. Is there enough demand?",
         "a": "We check before we spend. The pre-spend audit sizes the demand for your services in your area, and we'll tell you straight if paid search isn't the right channel."
