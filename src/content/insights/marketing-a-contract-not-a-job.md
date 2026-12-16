@@ -67,7 +67,7 @@ This is the single most common mistake, and it is expensive in both directions.
 
 A firm looks at a contract enquiry, sees a monthly figure, and sets an acquisition budget against it. But a three-year contract at that monthly figure, with a realistic renewal rate and the ad-hoc work that comes alongside it, is worth a multiple of what the first invoice suggests, often five to ten times.
 
-Work out the real figure: monthly value, times realistic contract life, times renewal probability, plus the incidental work the relationship generates. That number is what you can afford to spend to win one. It is almost always far more than firms assume, which is why they under-invest in a channel that would pay back handsomely and conclude it does not work.
+Work out the real figure: monthly value, times realistic contract life, times renewal probability, plus the incidental work the relationship generates. That number is what you can afford to spend to win one. It is almost always far more than firms assume, which is why they under-invest in a channel that would pay back handsomely and conclude it does not work. The same arithmetic applies outside maintenance contracts: a surveying firm pricing a [dilapidations enquiry](/insights/dilapidations-the-surveying-instruction-with-a-deadline-built-in) against the single fee, rather than the landlord or agent who instructs every quarter, makes the identical mistake.
 
 ## Handle the few enquiries properly
 

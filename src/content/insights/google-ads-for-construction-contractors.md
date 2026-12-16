@@ -20,7 +20,7 @@ Most Google Ads accounts run for contractors are built the way you would build o
 
 The accounts that win contracts are built differently, because the purchase is different. Nobody buys a cladding package the way they buy a patio. They buy it from a list, on scope, accreditation and programme, after a conversation with an estimator. The account should be built the way that list is built.
 
-If the question you actually have is which agency should build it, [the buyer's guide for contracting firms](/insights/how-to-choose-a-paid-search-agency-for-a-contracting-firm) answers that one. This piece is about the work itself.
+If the question you actually have is which agency should build it, [the buyer's guide for contracting firms](/insights/how-to-choose-a-paid-search-agency-for-a-contracting-firm) answers that one. If it is whether paid search is even the right source for your kind of contractor, [where contractor enquiries actually come from in the UK](/insights/lead-generation-for-contractors-and-builders-uk) compares the five routes first. This piece is about the work itself.
 
 ## Who is actually searching for a construction contractor?
 
