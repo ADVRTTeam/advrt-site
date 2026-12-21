@@ -63,7 +63,7 @@ It names a project type and a location. It says when the work is needed. It tell
 
 That is not too much to ask of a form. A homeowner planning an extension knows roughly what they want to spend. A facilities manager knows the compliance date. If your form does not ask, you are paying to ring people and find out. [Quotation forms that qualify](/insights/quotation-forms-that-qualify) sets out a two-stage form that captures the contact first and qualifies second, so nothing is lost and nothing arrives unfiltered.
 
-Some trades have two buyers hiding behind one search term. [Asbestos removal leads come from two different buyers](/insights/asbestos-two-buyers-one-page), a homeowner with a garage roof and a duty holder with a survey report, and a single page serves neither. Check your own search terms for the same split before you build anything.
+Some trades have two buyers hiding behind one search term. [Asbestos removal leads come from two different buyers](/insights/asbestos-two-buyers-one-page), a homeowner with a garage roof and a duty holder with a survey report, and a single page serves neither. Check your own search terms for the same split before you build anything. The largest current example is external wall work, where the building owner with a statutory deadline and the main contractor with a programme are searching for the same firms in completely different words; [cladding remediation leads](/insights/cladding-remediation-the-external-wall-work-nobody-is-marketing) sets out what each of them types.
 
 ## Which route should a specialist contractor start with?
 

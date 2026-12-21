@@ -102,6 +102,14 @@ Generalist digital agencies run most of it. They will take a contracting firm al
 
 "Lead generation for contractors and builders" covers two different businesses, and an agency should say which it is built for. A domestic builder sells to homeowners, locally, on reviews and response time. A specialist or commercial contractor sells to main contractors, developers, facilities managers and duty holders, on scope, accreditation and programme. The searches are different, the pages are different and the qualification is different, and so are the places the enquiries come from in the first place, which [lead generation for contractors and builders in the UK](/insights/lead-generation-for-contractors-and-builders-uk) maps source by source. A campaign built for one will fill the other's inbox with the wrong enquiry, which is why the first question in this piece is the one about your buyer. What the account itself should look like once you have answered it is in [Google Ads for construction contractors](/insights/google-ads-for-construction-contractors).
 
+## How do you judge a paid search agency's construction case studies?
+
+Every agency that wants to be the best paid search agency for construction leads has a case study that says so. Most of them are unreadable in the one way that matters: they do not tell you whether the result would transfer to your firm.
+
+Read a construction case study for five things. **The buyer**, not the sector: a result for a kitchen fitter selling to homeowners tells you nothing about winning package work from main contractors, however many times the word construction appears. **The metric**: a rise in clicks, impressions or "leads" is activity; a rise in tenders invited, site visits booked or jobs won is a result, and the agency should know the difference. **The period**: three good months in spring is a season, not a system. **The ownership**: whose ad account, whose pages, whose tracking, and whether the client kept them afterwards. **The absence**: what the case study does not mention is usually the cost per won job, and if it is missing, ask for it.
+
+Then ask the question the case study was written to avoid: what happened to that client's cost per won job in the second year, once the easy searches were won? An agency that can answer it has been measuring the right thing. One that cannot has been measuring what the platform reports.
+
 ## The warning signs, briefly
 
 One of these is a question to ask. Two or three together is a reason to walk away.

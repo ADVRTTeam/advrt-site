@@ -60,7 +60,7 @@ Build the negative list before the campaign goes live, from the search terms you
 
 Think of the page as the pre-qualification questionnaire a main contractor sends out, answered in advance and in order.
 
-- **Scope, in one sentence.** What you do, for whom, and the package sizes you take. "Design, supply and install of rainscreen cladding for main contractors on schemes from £250k" tells an estimator in ten seconds whether to read on.
+- **Scope, in one sentence.** What you do, for whom, and the package sizes you take. "Design, supply and install of rainscreen cladding for main contractors on schemes from £250k" tells an estimator in ten seconds whether to read on. If the same firm also wants the building owners now procuring [cladding remediation](/insights/cladding-remediation-the-external-wall-work-nobody-is-marketing) directly, that is a second buyer and a second set of pages.
 - **Accreditations, named.** CHAS, SafeContractor, Constructionline, SSIP, ISO 9001, 14001 and 45001, and the trade-specific ones that matter in your discipline. Logos help, but the names in text help more, because that is what the procurement search was for.
 - **Sectors and building types.** The buyer wants to see their project type in your list.
 - **Capacity and reach.** Where you work, how many gangs, what programme you can take on and when.
