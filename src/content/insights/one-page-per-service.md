@@ -22,7 +22,7 @@ It is an understandable instinct. The homepage is the best page on the site. It 
 
 ## A homepage is a compromise by definition
 
-Your homepage has to serve a homeowner who wants a Level 2 survey, a solicitor chasing a probate valuation, a commercial landlord with an EPC deadline and a graduate looking at your careers page. Serving all of them means leading with none of them.
+Your homepage has to serve a homeowner who wants a Level 2 survey, a solicitor chasing a probate valuation, a commercial landlord with an EPC deadline and a graduate looking at your careers page. Serving all of them means leading with none of them. Valuation alone has half a dozen purposes behind it, each with a different instructing party, which is why [commercial valuation](/insights/commercial-valuation-the-biggest-surveying-search-and-why-most-of-it-is-not-a-client) needs a page per purpose rather than one.
 
 So the visitor who searched for one specific thing arrives and has to go looking for it. Most of the time they do not go looking. They go back.
 

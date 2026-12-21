@@ -75,7 +75,7 @@ Because almost nobody in this market instructs once. A landlord with a portfolio
 
 That changes the arithmetic of what you can afford to pay for the first enquiry. It is the same logic as [marketing a contract rather than a job](/insights/marketing-a-contract-not-a-job): the value is in the relationship the first instruction opens, so the cost of winning it should be judged against the lifetime, not the invoice. A homebuyer survey client moves house once a decade. A managing agent instructs a dilapidations surveyor every quarter.
 
-It also means the section 18 valuation is a cross-instruction worth having in-house or close at hand, because the tenant who needs one needs it from someone the dilapidations surveyor trusts, and that someone is often the same firm.
+It also means the section 18 valuation is a cross-instruction worth having in-house or close at hand, because the tenant who needs one needs it from someone the dilapidations surveyor trusts, and that someone is often the same firm. Where that valuation sits among the other purposes a commercial practice gets instructed for is in [commercial valuation: the biggest surveying search](/insights/commercial-valuation-the-biggest-surveying-search-and-why-most-of-it-is-not-a-client).
 
 ## The short version
 

@@ -62,7 +62,7 @@ That is the arithmetic that should set what a contractor is willing to spend to 
 
 The main contractor and the building owner should never land on the same page. One wants a certified installer who can hit a programme and provide a certificate of conformity at handover under Regulation 38. The other wants to understand a problem they did not know they had and find someone trustworthy to fix it. The vocabulary is different, the decision is different and the form should ask different questions: programme dates and specification for one, building type, height, occupancy and the date of the last assessment for the other.
 
-A contractor that serves both can serve both. It just cannot do it on one page.
+A contractor that serves both can serve both. It just cannot do it on one page. The same split, on a far larger programme, is the subject of [cladding remediation: the external wall work with a deadline](/insights/cladding-remediation-the-external-wall-work-nobody-is-marketing).
 
 ## The short version
 
