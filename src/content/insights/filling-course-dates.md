@@ -75,3 +75,5 @@ That way the enquiry arrives with its funding position already known, and the ca
 A last point that gets overlooked: most training is recurring. Certificates expire, refreshers come due, cards need renewing.
 
 A learner who had a good experience is the cheapest booking you will ever get, and an employer who booked five people once will book five more. Capturing expiry dates at booking and running a simple reminder campaign against them is low effort and compounds every year, which is more than can be said for most of the advertising budget.
+
+It matters most where the law sets no interval at all. [Fire marshal training has no statutory refresher date](/insights/fire-marshal-training-the-compliance-course-without-a-calendar), so the provider who records the training date and sends the reminder is the one who gets the repeat booking.
