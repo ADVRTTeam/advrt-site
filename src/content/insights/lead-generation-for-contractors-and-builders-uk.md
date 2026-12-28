@@ -5,7 +5,7 @@ excerpt: 'Five places a contractor’s enquiries come from, what each one really
 topic: 'Strategy'
 crumb: 'Contractors · Lead generation'
 date: 2026-12-16
-mins: 8
+mins: 9
 sectors:
   - 'contractors'
 takeaways:
@@ -76,6 +76,20 @@ Start where your best buyer already is.
 **Mostly commercial direct.** Paid search on the obligation, not the trade. The facilities manager searches for the inspection, the regulation or the failure, and [price and regulation questions beat "near me"](/insights/price-and-regulation-beat-near-me) in every trade we have run. A page per obligation, a form that asks for the deadline, and a phone that is answered.
 
 Our own [lead generation for specialist contractors](/contractors) work follows this order because we learned it on our own brands, where a wrong guess costs us rather than a client.
+
+## How do lead generation suppliers for contractors charge?
+
+Four models, and each one shapes what the supplier wants from you.
+
+**Per lead or per credit.** The shared-lead platforms. You pay when an enquiry is released to you, or buy credits to unlock them, and the same enquiry is usually sold to several firms. The supplier earns most when it releases the most leads, so the incentive is volume, not fit. Judge it on cost per won job, and read the refund terms before buying a pack.
+
+**Subscription.** Directories, planning alert services and project databases. A fixed monthly or annual fee for access, whatever you win from it. The supplier's incentive is renewal, which is better aligned with you than per-lead pricing, but the fee is due whether your PQQ is current or not.
+
+**Management fee plus your media spend.** Most agencies. You pay the agency a fee and pay the advertising platform directly for the clicks. The fee may be fixed or a percentage of spend. A percentage gives the agency a reason to want your budget to grow, which is not the same as wanting your cost per job to fall. Ask which.
+
+**Performance pricing.** A fee per qualified enquiry or a share of won work. Rare in construction because qualification is hard to agree, and where it exists the definition of "qualified" is the whole contract. Read it twice.
+
+Whichever model is offered, three questions settle it: who owns the account, the pages and the data at the end; what exactly you are paying for; and whether the supplier's case studies describe your kind of contractor, your kind of buyer and a cost per won job rather than a count of leads. [How to judge a paid search agency's construction case studies](/insights/how-to-choose-a-paid-search-agency-for-a-contracting-firm) goes through that last one in detail.
 
 ## Who runs lead generation for contractors and builders in the UK?
 
