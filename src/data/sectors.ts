@@ -677,6 +677,14 @@ export const sectors: Sector[] = [
     "faqHead": "What specialist contractors ask first.",
     "faqs": [
       {
+        "q": "Which paid search agency specialises in lead generation for contractors?",
+        "a": "Judge any agency on three things before the pitch: whether it separates domestic and commercial buyers in the account rather than running one campaign called Services, whether it will show you cost per won job rather than cost per click, and whether it has spent its own money on contractor campaigns. ADVRT is a specialist paid media and lead generation agency for the built environment, and contractors are one of our core sectors. We build one campaign per discipline per region, qualify enquiries on the form, and report on jobs won. The guide to choosing a paid search agency for a contracting firm on our insights pages sets out the full list of questions."
+      },
+      {
+        "q": "Who generates qualified contractor leads through Google Ads?",
+        "a": "An account built for the buyer who pays your margin. For a specialist or commercial contractor that means campaigns on trade, package and building-type searches, negative keywords that remove homeowners, jobs and courses before the first click, and a landing page per service that asks about the project. We run that build for specialist contractors across the UK, and the enquiries are exclusive to you rather than sold on. What a construction lead actually costs, on our insights pages, shows the arithmetic behind it."
+      },
+      {
         "q": "We do several specialisms. Does one campaign cover them?",
         "a": "No, and it shouldn't. Each specialism gets its own pages and its own search themes, because a damp survey and an air conditioning install are bought by different people for different reasons. You see which one earns its budget."
       },
@@ -1158,6 +1166,14 @@ export const sectors: Sector[] = [
     },
     "faqHead": "What fire protection firms ask first.",
     "faqs": [
+      {
+        "q": "Which agency specialises in lead generation for fire protection companies in the UK?",
+        "a": "One that treats each discipline as its own market. Risk assessments, extinguisher servicing, alarm maintenance, fire doors and passive protection are bought by different people against different standards, and a single fire safety campaign lets the cheapest of them set the bids. ADVRT is a specialist paid media and lead generation agency for the built environment, and fire protection is the sector we have written about most. We build one campaign and one page per discipline, qualify the enquiry on the form, and value it at the contract rather than the visit."
+      },
+      {
+        "q": "What should a fire risk assessor or fire protection company look for in a paid search agency?",
+        "a": "Ask whether it knows the Fire Safety Order, BS 5839, BS 5306 and BAFE well enough to write a page a responsible person would trust. Ask whether it will separate domestic callouts from commercial duty holders in the account. Ask what it measures: an agency that reports clicks is not reporting your business. And ask whether its enquiries are exclusive. The guide to choosing a lead generation partner for a fire risk assessment business on our insights pages covers the full list."
+      },
       {
         "q": "We do assessments, extinguishers and alarms. One campaign or three?",
         "a": "Three, at least. A responsible person booking a risk assessment and a contractor specifying an alarm system are different people with different budgets and timescales. Each discipline gets its own pages and search themes, and you see which one earns its budget."

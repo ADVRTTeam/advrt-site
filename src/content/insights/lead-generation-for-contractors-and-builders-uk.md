@@ -89,6 +89,8 @@ Three kinds of supplier, and it pays to know which you are talking to.
 
 Nobody on that list is the right answer for every contractor. The right answer is the one that matches your buyer, owns nothing you should own, and is judged on jobs won.
 
+If you want to put numbers on those comparisons, [what a construction lead actually costs](/insights/what-a-construction-lead-actually-costs) walks through cost per click, cost per enquiry and cost per won job for domestic and commercial work.
+
 ## The short version
 
 Decide who buys from you before you decide where to find them. Know whether each source is shared or exclusive, rented or owned. Compare on cost per won job. Build a page per specialism so the enquiry has somewhere to land, and ask on the form what you would otherwise have to ring and find out. Then let the numbers, not the invoice, tell you which source to feed.

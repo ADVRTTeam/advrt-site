@@ -59,6 +59,8 @@ Three moves, in order:
 - **Make your forms do the qualifying.** A two-stage quotation form that captures property type, value, location and timescale hands you everything you need to price the job, and filters out the work you don't want.
 - **Answer fast.** Whatever your channel mix, response speed is the cheapest conversion upgrade there is. Minutes, not hours.
 
+The same arithmetic applies to every trade on this blog. [What a construction lead actually costs](/insights/what-a-construction-lead-actually-costs) runs it for contractors, where the numbers are very different and the mistake is the same.
+
 ## What good looks like
 
 These are first-month enquiry counts from three of our surveying clients, each with their own pages, their own campaigns and their own tracking:
