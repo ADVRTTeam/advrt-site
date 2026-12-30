@@ -92,6 +92,8 @@ Someone who knows the Fire Safety Order from the Building Safety Act, can tell B
 
 The method behind all of this, and why it works when search volumes in a specialist trade look small, is in [ranking without traffic](/insights/ranking-without-traffic).
 
+Detection and alarm is the discipline where the renewal value most changes the bid. [Fire alarm maintenance: the six-monthly visit that sells the contract](/insights/fire-alarm-maintenance-the-six-monthly-visit-that-sells-the-contract) sets out why.
+
 ## The short version
 
 One campaign per discipline. Bid on the obligation and the type questions as well as the supplier search. A page per duty that states the law, names the standard and shows a price. A form that asks about the premises. Ring back in five minutes. Bid against the contract, not the invoice.

@@ -77,6 +77,8 @@ That changes the arithmetic of what you can afford to pay for the first enquiry.
 
 It also means the section 18 valuation is a cross-instruction worth having in-house or close at hand, because the tenant who needs one needs it from someone the dilapidations surveyor trusts, and that someone is often the same firm.
 
+Dilapidations is one of two surveying disciplines where the buyer arrives with a third party's requirement in hand. The other is [commercial valuation](/insights/commercial-valuation-the-instruction-that-arrives-from-a-lender), where the lender, the trustee or the accountant sets the purpose and the standard.
+
 ## The short version
 
 Dilapidations has a deadline built into it by the Protocol, two clients who search differently, and a glossary that earns citations while the urgent tail earns instructions. Build a page for the tenant and a page for the landlord. Go after the deadline searches first, the definitions second, the head terms last. Ask on the form for the date and the role. Then price the enquiry against the instructions that follow it, because in this discipline the first job is rarely the last. If that is the kind of [lead generation for surveyors](/surveyors) you want, this is where to start.

@@ -86,6 +86,8 @@ One premises needing a dozen extinguishers serviced and a facilities manager wit
 
 All three can be served by the same firm. They should not be served by the same page, for the reasons set out in [how many pages a multi-trade firm actually needs](/insights/how-many-pages-does-a-multi-trade-firm-need). Extinguishers pass the test for a split comfortably.
 
+The same pattern holds for detection. [Fire alarm maintenance](/insights/fire-alarm-maintenance-the-six-monthly-visit-that-sells-the-contract) is the six-monthly visit that opens the rest of the building.
+
 ## The honest size of it
 
 This is not a huge market, and it is worth saying so. The number of people in any given region who need an extinguisher contract this quarter is modest, and the national providers have most of the ones who already know they need one.
